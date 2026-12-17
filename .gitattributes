@@ -1,0 +1,8 @@
+*.pdf binary
+*.safetensors binary
+*.mp4 binary
+*.png binary
+*.woff binary
+*.woff2 binary
+*.html -diff
+03_final/application/dist/assets/*.js -diff

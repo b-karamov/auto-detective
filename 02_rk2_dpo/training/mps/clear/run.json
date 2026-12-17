@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "backend": "mps",
+  "hardware": "mps",
+  "seed": 1729,
+  "versions": {
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "trl": "0.24.0",
+    "peft": "0.17.1",
+    "datasets": "4.3.0"
+  },
+  "beta": 0.1,
+  "n": 241,
+  "options": {
+    "output_dir": "checkpoints",
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 2,
+    "learning_rate": 1e-05,
+    "num_train_epochs": 1,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.08,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "bf16": false,
+    "fp16": false,
+    "gradient_checkpointing": false,
+    "max_length": 256,
+    "optim": "adamw_torch",
+    "logging_steps": 1,
+    "save_strategy": "epoch",
+    "save_only_model": true,
+    "save_total_limit": 2,
+    "report_to": "none",
+    "seed": 1729,
+    "disable_tqdm": true,
+    "dataloader_pin_memory": false,
+    "dataloader_num_workers": 0,
+    "torch_empty_cache_steps": 5
+  },
+  "abs_change": 301.63783633708954,
+  "ref_unchanged": true,
+  "best": null,
+  "trainable": 1622016,
+  "metrics": {
+    "train_runtime": 1025.8546,
+    "train_samples_per_second": 0.235,
+    "train_steps_per_second": 0.118,
+    "train_loss": 0.39594691252905473,
+    "epoch": 1.0
+  },
+  "trajectory": "val, fixed by task",
+  "sample_temperatures": [
+    0.0,
+    1.24,
+    1.66
+  ],
+  "parent": "SFT"
+}

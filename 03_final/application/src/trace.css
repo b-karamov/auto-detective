@@ -1,0 +1,73 @@
+.inspector{margin:0 0 15px;border-block:1px solid var(--gold);font-variant-numeric:tabular-nums;scroll-margin-top:18px}
+.inspector summary{display:flex;align-items:center;gap:12px;min-height:44px;padding:7px 12px;color:var(--ink);font-size:16px;list-style:none}
+.inspector summary::-webkit-details-marker{display:none}
+.inspector summary:hover{color:#007165;background:#fff9}
+.inspector summary svg{width:21px;height:21px;flex:none}
+.inspector summary svg:last-child{margin-left:auto}
+.inspector:not([open]) summary :is(.model,svg:first-child),.inspector[open] summary svg:last-child{display:none}
+.inspector[open]{border:1px solid #99ae89;border-radius:20px;padding:0 19px 18px;background:linear-gradient(125deg,#f6f7eade,#eef0deed);box-shadow:0 3px 8px #5023000d}
+.inspector[open] summary{position:sticky;top:0;z-index:2;background:#f3f4e6;box-shadow:0 1px 0 #b5c3a6;font-weight:800;font-size:21px;padding:14px 0}
+.model,.badge{display:inline-block;font-size:14px;line-height:1.3;border-radius:18px;padding:5px 12px}
+.model{margin-left:auto;font-weight:600;background:#d3dec9}
+.inspector h3{margin:18px 0 11px;border-top:1px solid var(--rule);padding-top:12px;font-size:20px;display:flex;gap:16px;align-items:baseline}
+.inspector h3:first-of-type{margin-top:0}
+.inspector h4{font-size:16px;padding:7px 13px;background:linear-gradient(180deg,#f1f3ea,#d7e1ca);border-radius:8px 8px 0 0}
+.state-grid{display:grid;grid-template-columns: .94fr 1.06fr;gap:14px}
+.state-grid section{border:1px solid #b6c4a8;border-radius:10px;display:flex;flex-direction:column;background:#fffdf486;min-width:0;padding-bottom:7px}
+.state-grid h4{margin-bottom:5px}
+.state-grid h4 button{width:100%;justify-content:space-between;font-weight:800}
+.past{padding:0 13px 10px;flex:1}
+.past button{display:block;text-align:left;padding-block:4px;width:100%}
+.past button::first-letter,.weight span::first-letter,.opt span::first-letter{text-transform:uppercase}
+.past button:hover,.proof button:hover{color:#008175;text-decoration:underline}
+.positive{color:#006656}.negative{color:#ac3114}
+.entropy{display:flex;align-items:center;gap:12px;border-top:1px solid #bdc5a9;padding:12px 0 4px;margin:0 13px}
+.entropy svg{width:42%;max-height:70px;color:#00746b}.entropy circle{cursor:pointer}.entropy circle:hover{fill:#df7300}
+.entropy strong{display:block;font-size:17px}
+.weight,.probability{display:grid;align-items:center;gap:10px}
+.weight{grid-template-columns:minmax(0,1.8fr) minmax(30px,1fr) 4.7em;font-size:14px;line-height:1.28;margin:auto 12px;padding:7px 0}
+.weight b,.probability b{text-align:right;white-space:nowrap}
+.meter{height:9px;background:#dddfcf;border-radius:5px;display:block}
+.meter i{display:block;height:100%;background:var(--teal);border-radius:5px}
+.prompt{position:relative;background:#fffefa;border:1px solid #c6ccb7;border-radius:9px;margin-bottom:12px}
+.prompt pre{white-space:pre-wrap;overflow-wrap:anywhere;font:500 14px/1.48 ui-monospace,Menlo,monospace;padding:12px 44px 12px 16px;margin:0;color:#141e1c}
+.prompt button{position:absolute;top:3px;right:3px;width:36px;height:36px;color:var(--teal);border-radius:7px}
+.prompt button:hover{background:#e2eee2}.prompt>span{position:absolute;top:6px;right:42px;padding:4px 8px;background:var(--ink);color:white;border-radius:8px;font-size:13px}
+.choice{display:grid;grid-template-columns:minmax(0,1.08fr) 8.5em minmax(0,1fr);align-items:center;gap:8px;padding:8px 12px;font-size:15px;line-height:1.32}
+.choice+.choice{border-top:1px solid #ced2be}.choice>span:nth-child(2){text-align:center}
+.labels{background:#d9e3cb;font-weight:800;border-radius:7px 7px 0 0}
+.opt{display:grid;grid-template-columns:20px 16px 1fr;gap:8px;align-items:center}
+.opt svg,.output svg{width:21px;height:21px;stroke-width:3;flex:none}
+.opt small{display:block}
+.probability{grid-template-columns:1fr 5.8em}
+.selected{background:#c9e2d4;border-radius:8px;color:#064339;font-weight:800}
+.selected .meter{background:#aecbbc}
+.excluded .opt{color:#923e1d}.excluded .opt span{text-decoration:line-through}
+.result-line,.output{display:flex;gap:10px;align-items:center}
+.result-line{justify-content:space-between;font-size:16px;margin:10px 10px 6px}
+.note{font-size:14px;color:var(--muted);margin:7px 10px}
+.draft+.draft{margin-top:16px}
+.badge{font-size:13px;font-weight:800}.ok{background:#c8e5cb;color:#075435}.reject{background:#ffdfca;color:#893517}
+.output{padding:0 9px;font-weight:800;color:#172222;margin:6px 0}
+.output span{white-space:pre-wrap}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);font-size:14px}
+.metrics span{padding:0 15px}.metrics span+span{border-left:1px solid var(--rule)}
+.metrics b{display:block;font-size:18px;margin-top:3px}
+@media(max-width:760px){
+ .state-grid{grid-template-columns:1fr}.state-grid section{padding-bottom:5px}
+ .inspector[open]{padding:0 11px 14px;border-radius:14px}
+ .inspector summary,.inspector[open] summary{gap:7px;min-height:42px;padding:9px 3px;font-size:14px}
+ .inspector summary svg{width:17px;height:17px}.model{font-size:11px;padding:4px 7px;white-space:nowrap}
+ .inspector h3{font-size:17px;gap:8px;padding-top:10px;margin:12px 0 8px}
+ .inspector h4,.inspector,.result-line,.entropy strong{font-size:14px}
+ .weight{font-size:13px;gap:5px}
+ .prompt pre{font-size:12px;padding:9px 34px 9px 9px}.prompt button{width:29px;height:29px}
+ .choice{grid-template-columns:minmax(0,1fr) 4.8em 6.3em;padding:8px 3px;font-size:12px;gap:3px}
+ .opt{grid-template-columns:12px 11px 1fr;gap:2px}.opt svg{width:13px}
+ .probability{display:flex;flex-direction:column-reverse;gap:4px;align-items:stretch}.meter{height:6px}
+ .metrics{grid-template-columns:1fr 1fr;gap:10px 0;font-size:13px}.metrics b{font-size:15px}.metrics span{padding:0 8px}
+ .metrics span:nth-child(odd){border:none}
+ .result-line{margin-inline:0;flex-wrap:wrap;gap:5px}.badge{font-size:11px;padding:5px 8px}
+ .output{padding:0;gap:6px}.note{font-size:13px}
+}
+@media(max-width:380px){.inspector[open] summary svg:nth-child(2){display:none}.choice{font-size:11px}.weight{grid-template-columns:1fr 4.8em}.weight .meter{display:none}}

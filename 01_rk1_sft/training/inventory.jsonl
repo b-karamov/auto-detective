@@ -1,0 +1,267 @@
+{"part":"аккумулятор","weight":6,"tags":["electric","electricity","energy","front","hood","power","start","store","wire"],"causes":["разряд батареи","потеря ёмкости","износ детали","короткое замыкание"]}
+{"part":"клеммы аккумулятора","weight":2,"tags":["attach","electric","energy","front","hood","power","start","wire"],"causes":["ослабление крепления","окисление контактов","загрязнение","нарушение контакта","излом детали"]}
+{"part":"генератор","weight":6,"tags":["electric","electricity","energy","front","hood","onmotor","power","rotate","wire"],"causes":["отсутствие зарядки","износ щёток","износ подшипника","короткое замыкание"]}
+{"part":"ремень генератора","weight":3,"tags":["belt","energy","front","gear","hood","onmotor","power","rotate","rubber","tension"],"causes":["обрыв","пробуксовка","износ детали","трещина в детали"]}
+{"part":"регулятор напряжения","weight":1,"tags":["electric","energy","front","hood","onmotor","power","wire"],"causes":["ошибка измерения","перегорание","нарушение контакта","полный отказ"]}
+{"part":"стартер","weight":6,"tags":["electric","electricmotor","energy","front","hood","motorized","onmotor","rotate","start","wire"],"causes":["заклинивание механизма","износ щёток","нарушение контакта","перегорание","полный отказ"]}
+{"part":"втягивающее реле","weight":2,"tags":["electric","energy","front","hood","move","onmotor","relay","start","switch","wire"],"causes":["залипание","перегорание","нарушение контакта","обрыв"]}
+{"part":"щётки стартера","weight":1,"tags":["electric","energy","front","hood","motorized","onmotor","start","wire"],"causes":["износ детали","заклинивание механизма","нарушение контакта"]}
+{"part":"замок зажигания","weight":2,"tags":["cabin","control","driver","electric","energy","locks","start","switch","vehicle_key","wire"],"causes":["заклинивание механизма","износ детали","перегорание","нарушение контакта"]}
+{"part":"иммобилайзер","weight":1,"tags":["access","cabin","electric","energy","start","vehicle_key","wire"],"causes":["блокировка запуска","сбой электроники","отсутствие электропитания"]}
+{"part":"батарейка брелока","weight":2,"tags":["access","doors","electric","electricity","key","lock","store","vehicle_key"],"causes":["разряд батареи","нарушение контакта","окисление контактов"]}
+{"part":"предохранитель","weight":3,"tags":["electric","energy","fuses","hood","power","wire"],"causes":["перегорание","нарушение контакта","оплавление"]}
+{"part":"катушка зажигания","weight":3,"tags":["drive","electric","energy","front","hood","motor","onmotor","spark","start","wire"],"causes":["короткое замыкание","трещина в детали","пропадание искры","полный отказ"]}
+{"part":"свечи зажигания","weight":6,"tags":["drive","electric","energy","front","hood","motor","onmotor","shake","spark","start","wire"],"causes":["износ детали","загрязнение","неправильный зазор","пропадание искры"]}
+{"part":"высоковольтные провода","weight":1,"tags":["attach","drive","electric","front","hood","motor","onmotor","spark","wire"],"causes":["обрыв","нарушение контакта","окисление контактов","короткое замыкание"]}
+{"part":"датчик положения коленвала","weight":1,"tags":["drive","electric","energy","front","hood","motor","onmotor","read","sense","sensor","start","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"топливный насос","weight":3,"tags":["drive","electric","electricmotor","energy","fluid","fuel","motor","motorized","pump","rear","start","wire"],"causes":["заклинивание механизма","износ детали","отсутствие электропитания","полный отказ"]}
+{"part":"топливный бак","weight":2,"tags":["drive","fluid","fuel","rear","tank","under"],"causes":["отсутствие топлива","утечка жидкости","коррозия металла","пробоина"]}
+{"part":"крышка бензобака","weight":1,"tags":["body","doors","drive","external","fuel","rear","seal"],"causes":["потеря герметичности","трещина в детали","заклинивание механизма"]}
+{"part":"топливный фильтр","weight":2,"tags":["drive","filter","fluid","fuel","motor","pipe","under"],"causes":["засорение","загрязнение","разрыв материала","утечка жидкости"]}
+{"part":"топливная форсунка","weight":2,"tags":["drive","electric","front","fuel","hood","motor","onmotor","valve","wire"],"causes":["засорение","утечка жидкости","заклинивание механизма"]}
+{"part":"воздушный фильтр двигателя","weight":4,"tags":["air","drive","filter","front","hood","intake","motor"],"causes":["засорение","загрязнение","разрыв материала"]}
+{"part":"дроссельная заслонка","weight":2,"tags":["air","drive","front","hood","intake","motor","move","onmotor","valve"],"causes":["загрязнение","заклинивание механизма","износ детали","подсос воздуха"]}
+{"part":"впускной коллектор","weight":2,"tags":["air","drive","front","hood","intake","motor","onmotor"],"causes":["трещина в детали","подсос воздуха","потеря герметичности","засорение"]}
+{"part":"датчик расхода воздуха","weight":2,"tags":["drive","electric","front","hood","intake","motor","read","sense","sensor","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"турбокомпрессор","weight":1,"tags":["air","drive","exhaust","front","hood","intake","motor","onmotor","rotate"],"causes":["износ детали","утечка жидкости","заклинивание механизма"]}
+{"part":"ремень ГРМ","weight":3,"tags":["belt","drive","front","gear","hood","motor","onmotor","rotate","rubber","tension","timing"],"causes":["обрыв","перескок привода","износ детали"]}
+{"part":"цепь ГРМ","weight":2,"tags":["drive","front","gear","hood","motor","onmotor","rotate","tension","timing"],"causes":["растяжение","обрыв","перескок привода","износ детали"]}
+{"part":"натяжной ролик","weight":1,"tags":["belt","drive","front","hood","motor","onmotor","rotate"],"causes":["заклинивание механизма","износ детали","появление люфта"]}
+{"part":"опора двигателя","weight":3,"tags":["drive","front","hold","hood","motor","onmotor","rubber","shake","support"],"causes":["износ детали","разрыв материала","появление люфта","излом детали"]}
+{"part":"масляный фильтр","weight":2,"tags":["drive","filter","fluid","front","hood","lube","motor","oil","onmotor","pipe"],"causes":["засорение","разрыв материала","потеря герметичности","утечка жидкости"]}
+{"part":"масляный насос","weight":1,"tags":["drive","fluid","front","hood","lube","motor","oil","onmotor","pump","rotate"],"causes":["износ детали","заклинивание механизма","недостаточное давление","полный отказ"]}
+{"part":"датчик давления масла","weight":2,"tags":["drive","electric","front","hood","lube","motor","oil","onmotor","panel","read","sense","sensor","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"прокладка клапанной крышки","weight":2,"tags":["drive","front","hood","leak","lube","motor","oil","onmotor","rubber","seal"],"causes":["износ детали","разрыв материала","потеря герметичности","утечка жидкости"]}
+{"part":"масляный поддон","weight":1,"tags":["drive","fluid","front","leak","lube","motor","oil","onmotor","tank","under"],"causes":["пробоина","трещина в детали","деформация детали","утечка жидкости"]}
+{"part":"поршневые кольца","weight":1,"tags":["drive","front","hood","lube","motor","move","oil","onmotor","seal"],"causes":["износ детали","залипание","излом детали"]}
+{"part":"прокладка головки блока","weight":2,"tags":["cool","drive","front","hood","leak","motor","onmotor","seal"],"causes":["прогар","разрыв материала","потеря герметичности","утечка жидкости"]}
+{"part":"радиатор двигателя","weight":6,"tags":["cool","cooler","drive","front","hood","leak"],"causes":["засорение","трещина в детали","пробоина","утечка жидкости"]}
+{"part":"термостат","weight":6,"tags":["cool","drive","front","hood","valve"],"causes":["заклинивание механизма","заклинивание в закрытом положении","заклинивание в открытом положении"]}
+{"part":"вентилятор радиатора","weight":3,"tags":["cool","drive","electric","electricmotor","fan","front","hood","motorized","rotate","wire"],"causes":["заклинивание механизма","перегорание","отсутствие электропитания","полный отказ"]}
+{"part":"помпа охлаждения","weight":3,"tags":["cool","drive","fluid","front","hood","onmotor","pump","rotate"],"causes":["утечка жидкости","износ подшипника","заклинивание механизма","износ детали"]}
+{"part":"патрубок охлаждения","weight":2,"tags":["cool","drive","fluid","fluidpart","front","hood","leak","pipe","rubber"],"causes":["трещина в детали","отсоединение детали","разрыв материала","утечка жидкости"]}
+{"part":"расширительный бачок","weight":2,"tags":["cool","drive","fluid","front","hood","leak","tank"],"causes":["трещина в детали","утечка жидкости","недостаток жидкости"]}
+{"part":"крышка расширительного бачка","weight":1,"tags":["cool","drive","front","hood","seal","valve"],"causes":["заклинивание механизма","потеря герметичности","трещина в детали"]}
+{"part":"датчик температуры двигателя","weight":2,"tags":["cool","drive","electric","front","hood","motor","panel","read","sense","sensor","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"глушитель","weight":3,"tags":["drive","exhaust","noise","rear","under"],"causes":["прогар","коррозия металла","отсоединение детали","пробоина"]}
+{"part":"катализатор","weight":2,"tags":["drive","exhaust","under"],"causes":["засорение","оплавление","механическое повреждение"]}
+{"part":"выпускной коллектор","weight":1,"tags":["drive","exhaust","front","hood","motor","onmotor"],"causes":["трещина в детали","прогар","потеря герметичности"]}
+{"part":"кислородный датчик","weight":1,"tags":["drive","electric","exhaust","motor","read","sense","sensor","under","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"компрессор кондиционера","weight":3,"tags":["ac","climate","comfort","front","hood","rotate"],"causes":["заклинивание механизма","износ детали","полный отказ","утечка жидкости"]}
+{"part":"контур хладагента","weight":2,"tags":["ac","climate","comfort","fluid","front","hood","leak","pipe"],"causes":["недостаток жидкости","потеря герметичности","утечка жидкости"]}
+{"part":"конденсатор кондиционера","weight":1,"tags":["ac","climate","comfort","cooler","front","hood"],"causes":["засорение","пробоина","утечка жидкости"]}
+{"part":"испаритель кондиционера","weight":2,"tags":["ac","air_path","cabin","climate","comfort","cool_air","cooler"],"causes":["загрязнение","засорение","обледенение","утечка жидкости"]}
+{"part":"дренаж кондиционера","weight":1,"tags":["ac","ac_water","cabin","climate","comfort","fluid","pipe","under"],"causes":["засорение","отсоединение детали"]}
+{"part":"салонный фильтр","weight":6,"tags":["air","air_path","cabin","climate","comfort","filter","vent"],"causes":["засорение","загрязнение","разрыв материала"]}
+{"part":"радиатор печки","weight":3,"tags":["air_path","cabin","climate","comfort","heat","heating","leak"],"causes":["засорение","трещина в детали","утечка жидкости"]}
+{"part":"вентилятор печки","weight":3,"tags":["air_path","blower","cabin","climate","comfort","electric","electricmotor","fan","motorized","rotate","vent","wire"],"causes":["заклинивание механизма","попадание постороннего предмета","износ подшипника","отсутствие электропитания","полный отказ"]}
+{"part":"резистор вентилятора печки","weight":2,"tags":["air_path","cabin","climate","comfort","electric","vent","wire"],"causes":["перегорание","обрыв","нарушение контакта","полный отказ"]}
+{"part":"заслонка отопителя","weight":2,"tags":["air","air_path","cabin","climate","comfort","heating","move","valve","vent"],"causes":["заклинивание механизма","излом детали","износ детали"]}
+{"part":"датчик температуры салона","weight":1,"tags":["cabin","climate","comfort","electric","read","sense","sensor","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"насос омывателя","weight":3,"tags":["electric","electricmotor","fluid","front","hood","motorized","outside","pump","visibility","wash","washer_liquid","wire"],"causes":["заклинивание механизма","перегорание","отсутствие электропитания","полный отказ"]}
+{"part":"форсунка омывателя","weight":3,"tags":["external","fluid","front","outside","pipe","visibility","wash","washer_liquid"],"causes":["засорение","обледенение","трещина в детали"]}
+{"part":"бачок омывателя","weight":2,"tags":["fluid","front","hood","leak","outside","tank","visibility","wash","washer_liquid"],"causes":["недостаток жидкости","замерзание жидкости","трещина в детали","утечка жидкости"]}
+{"part":"щётки стеклоочистителя","weight":4,"tags":["external","front","glass","glass_clean","move","outside","rubber","visibility","wipe"],"causes":["износ детали","разрыв материала","обледенение","отсоединение детали"]}
+{"part":"трапеция дворников","weight":2,"tags":["front","gear","glass_clean","hood","move","outside","rotate","visibility","wipe"],"causes":["заклинивание механизма","излом детали","появление люфта"]}
+{"part":"мотор стеклоочистителя","weight":3,"tags":["electric","electricmotor","front","glass_clean","hood","motorized","move","outside","rotate","visibility","wipe","wire"],"causes":["перегорание","заклинивание механизма","отсутствие электропитания","полный отказ"]}
+{"part":"датчик дождя","weight":2,"tags":["electric","front","glass","glass_clean","outside","read","sense","sensor","visibility","wipe","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"обогрев заднего стекла","weight":2,"tags":["electric","glass","heat","outside","rear","visibility","wire"],"causes":["обрыв","нарушение контакта","перегорание"]}
+{"part":"лобовое стекло","weight":2,"tags":["body","external","front","glass","outside","sealglass","visibility","window_pane"],"causes":["трещина в детали","скол","потеря герметичности"]}
+{"part":"наружное зеркало","weight":2,"tags":["door","doors","external","mirror","outside","visibility"],"causes":["трещина в детали","излом детали","ослабление крепления"]}
+{"part":"салонное зеркало","weight":1,"tags":["cabin","glass","mirror","outside","visibility"],"causes":["ослабление крепления","отсоединение детали","трещина в детали"]}
+{"part":"электропривод зеркала","weight":1,"tags":["door","doors","electric","electricmotor","mirror","motorized","outside","wire"],"causes":["заклинивание механизма","перегорание","отсутствие электропитания","полный отказ"]}
+{"part":"лампа ближнего света","weight":6,"tags":["electric","external","front","glow","headlight","lamp","light","outside","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"лампа дальнего света","weight":2,"tags":["electric","external","front","glow","headlight","high","lamp","light","outside","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"корпус фары","weight":2,"tags":["body","external","front","glow","headlight","light","outside","seal"],"causes":["трещина в детали","потеря герметичности","запотевание","попадание воды"]}
+{"part":"корректор фар","weight":2,"tags":["electric","front","glow","headlight","light","move","outside","wire"],"causes":["нарушение регулировки","заклинивание механизма","полный отказ"]}
+{"part":"предохранитель фар","weight":2,"tags":["electric","front","fuses","glow","headlight","hood","light","outside","wire"],"causes":["перегорание","обрыв","нарушение контакта"]}
+{"part":"переключатель света","weight":1,"tags":["cabin","control","driver","electric","glow","headlight","light","outside","switch","wire"],"causes":["залипание","нарушение контакта","излом детали","короткое замыкание"]}
+{"part":"задний фонарь","weight":2,"tags":["electric","external","glow","illum_rear","lamp","light","outside","rear","shine","signal","wire"],"causes":["перегорание","нарушение контакта","трещина в детали","попадание воды"]}
+{"part":"лампа указателя поворота","weight":3,"tags":["electric","external","glow","lamp","light","outside","shine","signal","turn","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"подрулевой переключатель","weight":2,"tags":["cabin","control","driver","electric","glow","outside","signal","switch","turn","wire"],"causes":["залипание","нарушение контакта","излом детали","короткое замыкание"]}
+{"part":"лампа стоп-сигнала","weight":2,"tags":["electric","external","glow","illum_rear","lamp","light","outside","rear","running","shine","signal","stop","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"выключатель стоп-сигналов","weight":2,"tags":["cabin","controller","driver","electric","glow","outside","running","signal","stop","switch","wire"],"causes":["залипание","нарушение контакта","излом детали","короткое замыкание"]}
+{"part":"лампа подсветки номера","weight":2,"tags":["electric","external","glow","illum_rear","lamp","light","outside","rear","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"плафон салона","weight":1,"tags":["cabin","electric","glow","lamp","light","outside","roof","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"спидометр","weight":2,"tags":["cabin","dash","driver","electric","panel","read","show","travel","wire"],"causes":["ошибка измерения","отсутствие электропитания","нарушение контакта","полный отказ"]}
+{"part":"указатель уровня топлива","weight":1,"tags":["cabin","dash","drive","driver","electric","fuel","panel","read","show","wire"],"causes":["ошибка измерения","заклинивание механизма","нарушение контакта","полный отказ"]}
+{"part":"указатель температуры","weight":2,"tags":["cabin","cool","dash","drive","driver","electric","panel","read","show","wire"],"causes":["ошибка измерения","нарушение контакта","полный отказ"]}
+{"part":"подсветка приборной панели","weight":2,"tags":["cabin","dash","driver","electric","glow","lamp","light","outside","shine","wire"],"causes":["перегорание","обрыв","нарушение контакта"]}
+{"part":"датчик парковки","weight":2,"tags":["alert","electric","external","parking","read","rear","sense","sensor","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"камера заднего вида","weight":2,"tags":["electric","external","outside","parking","rear","visibility","wire"],"causes":["загрязнение","попадание воды","отсутствие электропитания","полный отказ"]}
+{"part":"звуковой сигнал","weight":2,"tags":["electric","front","hood","sound","wire"],"causes":["нарушение контакта","отсутствие электропитания","полный отказ","короткое замыкание"]}
+{"part":"динамик","weight":2,"tags":["audio","cabin","comfort","door","doors","electric","sound","wire"],"causes":["нарушение контакта","отсутствие электропитания","полный отказ","короткое замыкание"]}
+{"part":"магнитола","weight":2,"tags":["audio","cabin","comfort","control","dash","electric","wire"],"causes":["зависание устройства","сбой электроники","отсутствие электропитания","полный отказ"]}
+{"part":"розетка прикуривателя","weight":1,"tags":["auto_power","cabin","electric","energy","power","wire"],"causes":["нарушение контакта","перегорание","оплавление"]}
+{"part":"обогрев сиденья","weight":2,"tags":["cabin","comfort","electric","heat","seat","wire"],"causes":["обрыв","перегорание","нарушение контакта"]}
+{"part":"механизм регулировки сиденья","weight":1,"tags":["cabin","comfort","hold","move","seat"],"causes":["заклинивание механизма","излом детали","износ детали"]}
+{"part":"ремень безопасности","weight":2,"tags":["belt","cabin","comfort","hold","move","safety","tension"],"causes":["заклинивание механизма","разрыв материала","износ детали"]}
+{"part":"подушка безопасности","weight":1,"tags":["cabin","comfort","electric","safety","wire"],"causes":["нарушение контакта","сбой электроники","полный отказ"]}
+{"part":"дверной замок","weight":2,"tags":["access","body","door","doors","lock","locks","move"],"causes":["заклинивание механизма","обледенение","износ детали","излом детали"]}
+{"part":"актуатор замка","weight":2,"tags":["access","door","doors","electric","lock","motorized","move","wire"],"causes":["заклинивание механизма","перегорание","отсутствие электропитания","полный отказ"]}
+{"part":"внутренняя ручка двери","weight":2,"tags":["access","cabin","control","door","doors","move"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"петля двери","weight":2,"tags":["attach","body","door","doors","hold","mechanism","move"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"уплотнитель двери","weight":2,"tags":["body","door","doors","insulate","rubber","seal"],"causes":["износ детали","разрыв материала","отсоединение детали","потеря герметичности"]}
+{"part":"концевик двери","weight":2,"tags":["alert","controller","door","doors","electric","switch","wire"],"causes":["залипание","нарушение контакта","окисление контактов","полный отказ"]}
+{"part":"мотор стеклоподъёмника","weight":3,"tags":["door","doors","electric","electricmotor","motorized","outside","rotate","window","wire"],"causes":["заклинивание механизма","износ щёток","перегорание","отсутствие электропитания","полный отказ"]}
+{"part":"механизм стеклоподъёмника","weight":2,"tags":["door","doors","hold","move","outside","window"],"causes":["заклинивание механизма","обрыв","излом детали","износ детали"]}
+{"part":"кнопка стеклоподъёмника","weight":1,"tags":["cabin","control","controller","door","doors","electric","outside","switch","window","wire"],"causes":["залипание","нарушение контакта","излом детали","короткое замыкание"]}
+{"part":"замок багажника","weight":1,"tags":["access","body","boot","doors","lock","locks","rear"],"causes":["заклинивание механизма","обледенение","излом детали","износ детали"]}
+{"part":"упор крышки багажника","weight":1,"tags":["body","boot","doors","hold","mechanism","move","rear"],"causes":["снижение эффективности","утечка жидкости","отсоединение детали"]}
+{"part":"уплотнитель багажника","weight":1,"tags":["body","boot","doors","insulate","rear","rubber","seal"],"causes":["износ детали","разрыв материала","потеря герметичности","отсоединение детали"]}
+{"part":"шина","weight":6,"tags":["axle","external","rotate","rubber","running","surface","tire","wheel"],"causes":["прокол","износ детали","вздутие","разрыв материала","утечка воздуха"]}
+{"part":"вентиль шины","weight":1,"tags":["axle","external","rotate","running","seal","tire","valve","wheel"],"causes":["трещина в детали","утечка воздуха","потеря герметичности"]}
+{"part":"диск колеса","weight":3,"tags":["axle","external","rotate","running","shake","wheel"],"causes":["деформация детали","трещина в детали","биение"]}
+{"part":"балансировка колеса","weight":2,"tags":["axle","balance","external","rotate","running","shake","tire","wheel"],"causes":["дисбаланс"]}
+{"part":"ступичный подшипник","weight":3,"tags":["axle","balance","bearingpart","hold","noise","rotate","running","wheel"],"causes":["износ детали","появление люфта","заклинивание механизма","недостаток смазки"]}
+{"part":"датчик давления в шине","weight":1,"tags":["axle","electric","read","running","sense","sensor","tire","wheel","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"углы установки колёс","weight":2,"tags":["axle","chassis","running","steer","tire","wheel"],"causes":["нарушение регулировки"]}
+{"part":"тормозные колодки","weight":6,"tags":["friction","noise","running","stop","wheel"],"causes":["износ детали","загрязнение","механическое повреждение"]}
+{"part":"тормозной диск","weight":3,"tags":["friction","rotate","running","shake","stop","wheel"],"causes":["износ детали","деформация детали","трещина в детали"]}
+{"part":"суппорт","weight":3,"tags":["hold","move","running","stop","wheel"],"causes":["заклинивание механизма","износ детали","утечка жидкости"]}
+{"part":"тормозной шланг","weight":2,"tags":["fluid","fluidpart","leak","pipe","rubber","running","stop","wheel"],"causes":["трещина в детали","разрыв материала","утечка жидкости"]}
+{"part":"датчик ABS","weight":2,"tags":["electric","read","running","sense","sensor","stop","wheel","wire"],"causes":["ошибка измерения","загрязнение","нарушение контакта","полный отказ"]}
+{"part":"главный тормозной цилиндр","weight":2,"tags":["front","hood","leak","running","stop"],"causes":["утечка жидкости","заклинивание механизма","износ детали"]}
+{"part":"вакуумный усилитель тормозов","weight":1,"tags":["front","hood","running","stop"],"causes":["потеря герметичности","полный отказ"]}
+{"part":"стояночный тормоз","weight":2,"tags":["hold","rear","running","stop"],"causes":["растяжение","заклинивание механизма","износ детали","ослабление крепления"]}
+{"part":"педаль тормоза","weight":1,"tags":["cabin","control","driver","press","running","stop"],"causes":["заклинивание механизма","появление люфта","ослабление крепления"]}
+{"part":"амортизатор","weight":6,"tags":["axle","chassis","chassis_damping","leak","move","running","support","wheel"],"causes":["износ детали","утечка жидкости","снижение эффективности"]}
+{"part":"пружина подвески","weight":3,"tags":["axle","chassis","chassis_damping","hold","move","running","wheel"],"causes":["излом детали","проседание","деформация детали"]}
+{"part":"шаровая опора","weight":3,"tags":["attach","axle","chassis","move","running","steer","wheel"],"causes":["появление люфта","износ детали","излом детали"]}
+{"part":"стойка стабилизатора","weight":2,"tags":["attach","axle","chassis","move","noise","running","wheel"],"causes":["износ детали","появление люфта","ослабление крепления","излом детали"]}
+{"part":"сайлентблок","weight":2,"tags":["axle","chassis","chassis_damping","rubber","running","support","wheel"],"causes":["износ детали","разрыв материала","появление люфта","излом детали"]}
+{"part":"рулевой наконечник","weight":2,"tags":["attach","move","running","steer","wheel"],"causes":["появление люфта","износ детали","излом детали"]}
+{"part":"рулевая рейка","weight":3,"tags":["front","move","running","steer","under"],"causes":["появление люфта","утечка жидкости","износ детали","заклинивание механизма"]}
+{"part":"усилитель руля","weight":3,"tags":["front","hood","running","steer"],"causes":["утечка жидкости","отсутствие электропитания","полный отказ"]}
+{"part":"насос гидроусилителя","weight":2,"tags":["fluid","front","hood","pump","rotate","running","steer"],"causes":["износ подшипника","износ детали","утечка жидкости","заклинивание механизма"]}
+{"part":"рулевое колесо","weight":1,"tags":["cabin","control","driver","rotate","running","steer"],"causes":["износ детали","излом детали","ослабление крепления"]}
+{"part":"наружный ШРУС","weight":3,"tags":["driveline","gear","noise","rotate","trans","wheel"],"causes":["износ детали","появление люфта","недостаток смазки"]}
+{"part":"приводной вал","weight":2,"tags":["driveline","gear","rotate","trans","under","wheel"],"causes":["износ детали","появление люфта","деформация детали","недостаток смазки"]}
+{"part":"карданный вал","weight":1,"tags":["driveline","gear","rotate","shake","trans","under"],"causes":["износ детали","появление люфта","деформация детали","недостаток смазки"]}
+{"part":"диск сцепления","weight":3,"tags":["clutch","driveline","friction","front","gear","rotate","trans"],"causes":["износ детали","пробуксовка","перегрев"]}
+{"part":"выжимной подшипник","weight":2,"tags":["bearingpart","clutch","driveline","front","noise","rotate"],"causes":["износ детали","заклинивание механизма","появление люфта"]}
+{"part":"гидропривод сцепления","weight":2,"tags":["clutch","driveline","fluid","front","hood","leak","pipe"],"causes":["утечка жидкости","заклинивание механизма","износ детали"]}
+{"part":"педаль сцепления","weight":1,"tags":["cabin","clutch","control","driveline","driver","press"],"causes":["заклинивание механизма","появление люфта","ослабление крепления"]}
+{"part":"синхронизатор КПП","weight":2,"tags":["driveline","rotate","shift","trans"],"causes":["износ детали","излом детали"]}
+{"part":"механизм выбора передач","weight":2,"tags":["driveline","move","shift"],"causes":["заклинивание механизма","появление люфта","износ детали","излом детали"]}
+{"part":"рычаг переключения передач","weight":1,"tags":["cabin","control","driveline","driver","move","shift"],"causes":["износ детали","появление люфта","излом детали","ослабление крепления"]}
+{"part":"автоматическая коробка передач","weight":2,"tags":["driveline","gear","rotate","shift","trans"],"causes":["пробуксовка","износ детали","утечка жидкости","перегрев"]}
+{"part":"провод массы","weight":1,"tags":["attach","electric","energy","front","hood","power","start","wire"],"causes":["обрыв","нарушение контакта","окисление контактов","короткое замыкание"]}
+{"part":"реле стартера","weight":1,"tags":["electric","energy","front","hood","relay","start","switch","wire"],"causes":["залипание","перегорание","нарушение контакта","обрыв"]}
+{"part":"топливная магистраль","weight":1,"tags":["drive","fluid","fluidpart","fuel","leak","pipe","under"],"causes":["трещина в детали","утечка жидкости","отсоединение детали","засорение","разрыв материала"]}
+{"part":"впускной патрубок","weight":1,"tags":["air","drive","fluid","fluidpart","front","hood","intake","motor","pipe","rubber"],"causes":["трещина в детали","отсоединение детали","подсос воздуха"]}
+{"part":"интеркулер","weight":1,"tags":["air","cool_air","cooler","drive","front","hood","intake","motor"],"causes":["утечка жидкости","засорение","трещина в детали","пробоина"]}
+{"part":"свечи накаливания","weight":1,"tags":["drive","electric","energy","front","heat","hood","motor","onmotor","start","wire"],"causes":["перегорание","обрыв","нарушение контакта"]}
+{"part":"клапан вентиляции картера","weight":1,"tags":["drive","front","hood","intake","motor","onmotor","valve"],"causes":["заклинивание механизма","загрязнение","износ детали","утечка жидкости"]}
+{"part":"маслосъёмные колпачки","weight":1,"tags":["drive","front","hood","lube","motor","oil","onmotor","rubber","seal"],"causes":["износ детали","потеря герметичности","утечка жидкости"]}
+{"part":"приводной ремень","weight":1,"tags":["belt","front","gear","hood","onmotor","rotate","rubber","tension"],"causes":["обрыв","пробуксовка","износ детали","трещина в детали"]}
+{"part":"топливный фильтр в баке","weight":1,"tags":["drive","filter","fluid","fuel","pipe","rear"],"causes":["засорение","загрязнение","разрыв материала","утечка жидкости"]}
+{"part":"выхлопная труба","weight":1,"tags":["drive","exhaust","noise","rear","under"],"causes":["прогар","коррозия металла","отсоединение детали"]}
+{"part":"резонатор","weight":1,"tags":["drive","exhaust","noise","under"],"causes":["прогар","коррозия металла","отсоединение детали"]}
+{"part":"гофра глушителя","weight":1,"tags":["drive","exhaust","noise","under"],"causes":["прогар","разрыв материала","коррозия металла"]}
+{"part":"шланг омывателя","weight":1,"tags":["fluid","fluidpart","front","hood","outside","pipe","rubber","visibility","wash","washer_liquid"],"causes":["отсоединение детали","трещина в детали","замерзание жидкости","утечка жидкости"]}
+{"part":"реле стеклоочистителя","weight":1,"tags":["electric","front","glass_clean","hood","outside","relay","switch","visibility","wipe","wire"],"causes":["залипание","перегорание","нарушение контакта","обрыв"]}
+{"part":"кран печки","weight":1,"tags":["air_path","cabin","climate","comfort","fluid","heating","leak","pipe","valve"],"causes":["заклинивание механизма","утечка жидкости"]}
+{"part":"трос отопителя","weight":1,"tags":["air_path","cabin","climate","comfort","control","heating","move","tension"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"заднее стекло","weight":1,"tags":["body","external","glass","heat","outside","rear","sealglass","visibility","window_pane"],"causes":["трещина в детали","скол","механическое повреждение","ослабление крепления"]}
+{"part":"боковое стекло","weight":1,"tags":["body","door","doors","external","glass","move","outside","sealglass","visibility","window_pane"],"causes":["трещина в детали","скол","механическое повреждение","ослабление крепления"]}
+{"part":"рассеиватель фары","weight":1,"tags":["external","front","glow","headlight","light","outside"],"causes":["помутнение","трещина в детали","скол"]}
+{"part":"противотуманная фара","weight":1,"tags":["electric","external","front","glow","headlight","lamp","light","outside","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"реле поворотников","weight":1,"tags":["cabin","electric","glow","outside","relay","signal","switch","turn","wire"],"causes":["залипание","перегорание","нарушение контакта","обрыв"]}
+{"part":"светодиодная лента ходовых огней","weight":1,"tags":["electric","external","front","glow","lamp","light","outside","shine","wire"],"causes":["перегорание","нарушение контакта","попадание воды","потеря яркости"]}
+{"part":"парктроник","weight":1,"tags":["alert","electric","parking","rear","wire"],"causes":["загрязнение","сбой электроники","нарушение контакта","полный отказ"]}
+{"part":"экран мультимедиа","weight":1,"tags":["audio","cabin","comfort","dash","electric","read","show","wire"],"causes":["трещина в детали","зависание устройства","потеря яркости","отсутствие электропитания"]}
+{"part":"динамик сигнализации","weight":1,"tags":["electric","front","hood","sound","wire"],"causes":["нарушение контакта","отсутствие электропитания","полный отказ","короткое замыкание"]}
+{"part":"регулятор обдува","weight":1,"tags":["air_path","cabin","climate","comfort","control","dash","electric","switch","vent","wire"],"causes":["нарушение контакта","сбой электроники","заклинивание механизма"]}
+{"part":"защёлка бардачка","weight":1,"tags":["cabin","dash","hold","locks","move"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"крепление сиденья","weight":1,"tags":["attach","cabin","comfort","hold","seat"],"causes":["ослабление крепления","излом детали","коррозия металла"]}
+{"part":"застёжка ремня безопасности","weight":1,"tags":["cabin","comfort","hold","locks","move","safety","seat"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"блок центрального замка","weight":1,"tags":["access","cabin","doors","electric","lock","wire"],"causes":["зависание устройства","отсутствие электропитания","сбой электроники","нарушение контакта"]}
+{"part":"наружная ручка двери","weight":1,"tags":["access","body","control","door","doors","external","move"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"трос стеклоподъёмника","weight":1,"tags":["door","doors","move","outside","tension","window"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"ограничитель двери","weight":1,"tags":["body","door","doors","hold","mechanism","move"],"causes":["излом детали","ослабление крепления","заклинивание механизма","износ детали"]}
+{"part":"личинка замка двери","weight":1,"tags":["access","body","door","doors","lock","move","vehicle_key"],"causes":["заклинивание механизма","обледенение","износ детали","излом детали"]}
+{"part":"замок капота","weight":1,"tags":["body","doors","front","hold","hood","locks"],"causes":["заклинивание механизма","обледенение","износ детали","излом детали"]}
+{"part":"упор капота","weight":1,"tags":["body","doors","front","hold","hood","mechanism"],"causes":["снижение эффективности","утечка жидкости","отсоединение детали"]}
+{"part":"трос капота","weight":1,"tags":["body","control","doors","front","hood","move","tension"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"бампер","weight":1,"tags":["body","external"],"causes":["трещина в детали","деформация детали","ослабление крепления"]}
+{"part":"крыло","weight":1,"tags":["body","external","wheel"],"causes":["деформация детали","коррозия металла","трещина в детали","ослабление крепления"]}
+{"part":"подкрылок","weight":1,"tags":["body","wheel"],"causes":["ослабление крепления","излом детали","отсоединение детали"]}
+{"part":"крепёж колеса","weight":1,"tags":["attach","axle","external","hold","rotate","running","wheel"],"causes":["ослабление крепления","излом детали","коррозия металла"]}
+{"part":"ступица","weight":1,"tags":["axle","balance","bearingpart","hold","rotate","running","wheel"],"causes":["износ детали","появление люфта","излом детали","ослабление крепления"]}
+{"part":"трос стояночного тормоза","weight":1,"tags":["move","rear","running","stop","tension","under"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"тормозная трубка","weight":1,"tags":["fluid","fluidpart","leak","pipe","running","stop","under"],"causes":["трещина в детали","утечка жидкости","отсоединение детали","засорение","разрыв материала"]}
+{"part":"направляющие суппорта","weight":1,"tags":["move","running","stop","wheel"],"causes":["заклинивание механизма","износ детали","утечка жидкости"]}
+{"part":"опорный подшипник стойки","weight":1,"tags":["axle","bearingpart","chassis","rotate","running","steer","wheel"],"causes":["износ детали","заклинивание механизма","появление люфта"]}
+{"part":"втулка стабилизатора","weight":1,"tags":["axle","chassis","hold","rubber","running","wheel"],"causes":["износ детали","разрыв материала","появление люфта","излом детали"]}
+{"part":"рычаг подвески","weight":1,"tags":["attach","axle","chassis","move","running","wheel"],"causes":["износ детали","появление люфта","излом детали","ослабление крепления"]}
+{"part":"рулевая тяга","weight":1,"tags":["attach","front","move","running","steer","wheel"],"causes":["износ детали","появление люфта","излом детали","ослабление крепления"]}
+{"part":"пыльник ШРУСа","weight":1,"tags":["driveline","insulate","rotate","rubber","seal","trans","wheel"],"causes":["разрыв материала","трещина в детали","отсоединение детали"]}
+{"part":"рабочий цилиндр сцепления","weight":1,"tags":["clutch","driveline","fluid","hood","leak","move","pipe","trans"],"causes":["утечка жидкости","заклинивание механизма","износ детали"]}
+{"part":"трос сцепления","weight":1,"tags":["clutch","driveline","front","hood","move","tension","trans"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"трос выбора передач","weight":1,"tags":["driveline","hood","move","shift","tension","trans"],"causes":["обрыв","растяжение","заклинивание механизма","отсоединение детали"]}
+{"part":"опора коробки передач","weight":1,"tags":["driveline","hold","rubber","support","trans","under"],"causes":["износ детали","разрыв материала","появление люфта","излом детали"]}
+{"part":"датчик уровня топлива","weight":1,"tags":["drive","electric","fluid","fuel","panel","read","rear","sense","sensor","tank","wire"],"causes":["заклинивание механизма","ошибка измерения","нарушение контакта"]}
+{"part":"реле топливного насоса","weight":1,"tags":["drive","electric","energy","fuel","hood","relay","start","switch","wire"],"causes":["перегорание","нарушение контакта","залипание"]}
+{"part":"прокладка впускного коллектора","weight":1,"tags":["drive","hood","intake","motor","onmotor","seal"],"causes":["разрыв материала","износ детали","подсос воздуха"]}
+{"part":"датчик детонации","weight":1,"tags":["drive","electric","hood","motor","onmotor","read","sense","sensor","wire"],"causes":["ошибка измерения","нарушение контакта","полный отказ"]}
+{"part":"датчик положения распредвала","weight":1,"tags":["drive","electric","energy","hood","motor","onmotor","read","sense","sensor","start","timing","wire"],"causes":["ошибка измерения","нарушение контакта","полный отказ"]}
+{"part":"датчик положения дроссельной заслонки","weight":1,"tags":["drive","electric","hood","intake","motor","read","sense","sensor","wire"],"causes":["ошибка измерения","износ детали","нарушение контакта"]}
+{"part":"прокладка выпускного коллектора","weight":1,"tags":["drive","exhaust","hood","motor","onmotor","seal"],"causes":["прогар","разрыв материала","потеря герметичности"]}
+{"part":"натяжитель цепи ГРМ","weight":1,"tags":["drive","hold","hood","motor","onmotor","timing"],"causes":["износ детали","заклинивание механизма","излом детали"]}
+{"part":"шкив коленвала","weight":1,"tags":["drive","gear","hood","motor","onmotor","rotate"],"causes":["износ детали","ослабление крепления","деформация детали"]}
+{"part":"радиаторная решётка","weight":1,"tags":["body","cool","drive","external","front"],"causes":["засорение","излом детали","ослабление крепления"]}
+{"part":"маслосливная пробка","weight":1,"tags":["drive","lube","motor","oil","seal","under"],"causes":["ослабление крепления","износ детали","утечка жидкости"]}
+{"part":"сальник коленвала","weight":1,"tags":["drive","hood","insulate","lube","motor","oil","onmotor","rubber","seal"],"causes":["износ детали","разрыв материала","утечка жидкости"]}
+{"part":"моторное масло","weight":1,"tags":["drive","hood","liquid_itself","lube","motor","oil"],"causes":["недостаток масла","загрязнение"]}
+{"part":"охлаждающая жидкость","weight":1,"tags":["cool","drive","hood","liquid_itself"],"causes":["недостаток жидкости","замерзание жидкости","загрязнение"]}
+{"part":"крышка радиатора","weight":1,"tags":["cool","drive","front","hood","seal","valve"],"causes":["потеря герметичности","заклинивание механизма","трещина в детали"]}
+{"part":"датчик включения вентилятора","weight":1,"tags":["cool","drive","electric","front","hood","read","sense","sensor","wire"],"causes":["ошибка измерения","нарушение контакта","полный отказ"]}
+{"part":"кожух вентилятора","weight":1,"tags":["cool","drive","front","hood"],"causes":["ослабление крепления","трещина в детали"]}
+{"part":"ремень кондиционера","weight":1,"tags":["ac","belt","climate","comfort","front","gear","hood","rotate","rubber","tension"],"causes":["обрыв","износ детали","пробуксовка"]}
+{"part":"муфта компрессора кондиционера","weight":1,"tags":["ac","climate","comfort","electric","front","hood","rotate","wire"],"causes":["перегорание","износ детали","заклинивание механизма"]}
+{"part":"трубка кондиционера","weight":1,"tags":["ac","climate","comfort","fluid","fluidpart","front","hood","pipe"],"causes":["трещина в детали","потеря герметичности","утечка жидкости"]}
+{"part":"датчик давления кондиционера","weight":1,"tags":["ac","climate","comfort","electric","hood","read","sense","sensor","wire"],"causes":["ошибка измерения","нарушение контакта","полный отказ"]}
+{"part":"шланг отопителя","weight":1,"tags":["air_path","cabin","climate","comfort","fluid","fluidpart","heating","hood","pipe","rubber"],"causes":["трещина в детали","отсоединение детали","утечка жидкости"]}
+{"part":"мотор заслонки печки","weight":1,"tags":["air_path","cabin","climate","comfort","electric","electricmotor","heating","motorized","wire"],"causes":["заклинивание механизма","перегорание","полный отказ"]}
+{"part":"слив люка","weight":1,"tags":["ac_water","body","cabin","fluid","pipe","roof"],"causes":["засорение","отсоединение детали"]}
+{"part":"бачок тормозной жидкости","weight":1,"tags":["fluid","front","hood","running","stop","tank"],"causes":["недостаток жидкости","трещина в детали","утечка жидкости"]}
+{"part":"тормозная жидкость","weight":1,"tags":["hood","liquid_itself","running","stop"],"causes":["недостаток жидкости","попадание воды"]}
+{"part":"тормозной барабан","weight":1,"tags":["friction","rotate","running","stop","wheel"],"causes":["износ детали","деформация детали","трещина в детали"]}
+{"part":"колодки стояночного тормоза","weight":1,"tags":["friction","hold","rear","running","stop","wheel"],"causes":["износ детали","заклинивание механизма","отсоединение детали"]}
+{"part":"датчик износа колодок","weight":1,"tags":["alert","electric","read","running","sense","sensor","stop","wheel","wire"],"causes":["обрыв","ошибка измерения","нарушение контакта"]}
+{"part":"пыльник шаровой опоры","weight":1,"tags":["axle","chassis","insulate","rubber","running","seal","wheel"],"causes":["разрыв материала","трещина в детали","отсоединение детали"]}
+{"part":"пыльник рулевой рейки","weight":1,"tags":["front","insulate","rubber","running","seal","steer","under"],"causes":["разрыв материала","трещина в детали","отсоединение детали"]}
+{"part":"жидкость гидроусилителя","weight":1,"tags":["front","hood","liquid_itself","running","steer"],"causes":["недостаток жидкости","загрязнение"]}
+{"part":"опора стойки","weight":1,"tags":["axle","chassis","chassis_damping","hold","running","support","wheel"],"causes":["износ детали","появление люфта","разрыв материала"]}
+{"part":"гайка колеса","weight":1,"tags":["attach","external","hold","rotate","wheel"],"causes":["ослабление крепления","потеря детали"]}
+{"part":"протектор шины","weight":1,"tags":["axle","external","rotate","rubber","running","surface","tire","wheel"],"causes":["износ детали","разрыв материала","отслоение покрытия"]}
+{"part":"колпак колеса","weight":1,"tags":["external","rotate","wheel"],"causes":["ослабление крепления","потеря детали","трещина в детали"]}
+{"part":"сальник коробки передач","weight":1,"tags":["driveline","insulate","rubber","seal","shift","trans","under"],"causes":["износ детали","разрыв материала","утечка жидкости"]}
+{"part":"подвесной подшипник кардана","weight":1,"tags":["bearingpart","driveline","hold","rotate","trans","under"],"causes":["износ детали","заклинивание механизма","появление люфта"]}
+{"part":"маховик","weight":1,"tags":["clutch","driveline","gear","hood","onmotor","rotate","trans"],"causes":["износ детали","трещина в детали","появление люфта"]}
+{"part":"масло коробки передач","weight":1,"tags":["driveline","liquid_itself","lube","shift","trans","under"],"causes":["недостаток масла","утечка жидкости","загрязнение"]}
+{"part":"задний стеклоочиститель","weight":1,"tags":["external","glass","glass_clean","move","outside","rear","rubber","visibility","wipe"],"causes":["износ детали","разрыв материала","заклинивание механизма"]}
+{"part":"мотор заднего дворника","weight":1,"tags":["electric","electricmotor","glass_clean","motorized","outside","rear","rotate","visibility","wipe","wire"],"causes":["перегорание","заклинивание механизма","полный отказ"]}
+{"part":"форсунка заднего омывателя","weight":1,"tags":["fluid","outside","pipe","rear","visibility","wash","washer_liquid"],"causes":["засорение","обледенение","отсоединение детали"]}
+{"part":"лампа заднего хода","weight":1,"tags":["electric","external","glow","illum_rear","lamp","light","outside","rear","shine","signal","wire"],"causes":["перегорание","нарушение контакта","полный отказ"]}
+{"part":"лампа габаритного огня","weight":1,"tags":["electric","external","glow","lamp","light","outside","shine","signal","wire"],"causes":["перегорание","нарушение контакта"]}
+{"part":"выключатель заднего хода","weight":1,"tags":["controller","driveline","electric","glow","light","outside","switch","trans","under","wire"],"causes":["залипание","нарушение контакта","полный отказ"]}
+{"part":"реле фар","weight":1,"tags":["electric","glow","headlight","hood","light","outside","relay","switch","wire"],"causes":["залипание","перегорание","нарушение контакта"]}
+{"part":"блок предохранителей","weight":1,"tags":["cabin","electric","energy","fuses","power","wire"],"causes":["оплавление","нарушение контакта","попадание воды"]}
+{"part":"предохранитель прикуривателя","weight":1,"tags":["auto_power","cabin","electric","energy","fuses","power","wire"],"causes":["перегорание","нарушение контакта"]}
+{"part":"предохранитель печки","weight":1,"tags":["air_path","cabin","climate","comfort","electric","fuses","vent","wire"],"causes":["перегорание","нарушение контакта"]}
+{"part":"предохранитель стеклоподъёмника","weight":1,"tags":["cabin","electric","fuses","outside","window","wire"],"causes":["перегорание","нарушение контакта"]}
+{"part":"жгут проводов двери","weight":1,"tags":["door","doors","electric","wire"],"causes":["обрыв","короткое замыкание","нарушение контакта"]}
+{"part":"брелок сигнализации","weight":1,"tags":["access","control","electric","key","lock","vehicle_key"],"causes":["отсутствие электропитания","сбой электроники","попадание воды"]}
+{"part":"антенна","weight":1,"tags":["audio","comfort","electric","external","roof","wire"],"causes":["излом детали","нарушение контакта","ослабление крепления"]}
+{"part":"рычаг дворников","weight":1,"tags":["cabin","control","controller","driver","electric","glass_clean","switch","wipe","wire"],"causes":["излом детали","нарушение контакта","залипание"]}
+{"part":"кнопка звукового сигнала","weight":1,"tags":["cabin","control","controller","driver","electric","sound","switch","wire"],"causes":["нарушение контакта","залипание"]}
+{"part":"механизм складывания зеркала","weight":1,"tags":["door","doors","external","mirror","move","outside"],"causes":["заклинивание механизма","излом детали","износ детали"]}
+{"part":"уплотнитель лобового стекла","weight":1,"tags":["body","external","front","glass","insulate","outside","rubber","seal","sealglass","visibility"],"causes":["износ детали","потеря герметичности","разрыв материала"]}
+{"part":"дверной уплотнитель стекла","weight":1,"tags":["body","door","doors","glass","insulate","rubber","seal","sealglass"],"causes":["износ детали","разрыв материала","отсоединение детали"]}
+{"part":"петля капота","weight":1,"tags":["body","front","hold","hood","mechanism","move"],"causes":["ослабление крепления","коррозия металла","заклинивание механизма"]}
+{"part":"замок лючка бензобака","weight":1,"tags":["body","drive","fuel","lock","locks","rear"],"causes":["заклинивание механизма","обледенение","излом детали"]}
+{"part":"привод багажника","weight":1,"tags":["access","boot","doors","electric","mechanism","motorized","rear","wire"],"causes":["заклинивание механизма","перегорание","полный отказ"]}
+{"part":"кнопка открытия багажника","weight":1,"tags":["access","boot","control","controller","doors","electric","rear","switch","wire"],"causes":["нарушение контакта","залипание","полный отказ"]}
+{"part":"личинка замка багажника","weight":1,"tags":["access","boot","doors","lock","rear","vehicle_key"],"causes":["заклинивание механизма","обледенение","износ детали"]}

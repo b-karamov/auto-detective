@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "device": "Apple M5",
+  "bits": 4,
+  "seed": 1729,
+  "adapter": "q_proj,v_proj,o_proj",
+  "layers": 4,
+  "rank": 8,
+  "scale": 2.0,
+  "params": 540672,
+  "n": 4400,
+  "batch": 8,
+  "epochs": 2,
+  "lr": 0.00015,
+  "beta": null,
+  "best_step": 966,
+  "steps": 1100,
+  "abs_change_last": 3157.31023979187,
+  "seconds": 789.52
+}

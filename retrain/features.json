@@ -1,0 +1,5797 @@
+{
+  "parts": {
+    "аккумулятор": [
+      6,
+      [
+        "electric",
+        "electricity",
+        "energy",
+        "front",
+        "hood",
+        "power",
+        "start",
+        "store",
+        "wire"
+      ]
+    ],
+    "клеммы аккумулятора": [
+      2,
+      [
+        "attach",
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "power",
+        "start",
+        "wire"
+      ]
+    ],
+    "генератор": [
+      6,
+      [
+        "electric",
+        "electricity",
+        "energy",
+        "front",
+        "hood",
+        "onmotor",
+        "power",
+        "rotate",
+        "wire"
+      ]
+    ],
+    "ремень генератора": [
+      3,
+      [
+        "belt",
+        "energy",
+        "front",
+        "gear",
+        "hood",
+        "onmotor",
+        "power",
+        "rotate",
+        "rubber",
+        "strap",
+        "tension"
+      ]
+    ],
+    "регулятор напряжения": [
+      1,
+      [
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "onmotor",
+        "power",
+        "wire"
+      ]
+    ],
+    "стартер": [
+      6,
+      [
+        "electric",
+        "electricmotor",
+        "energy",
+        "front",
+        "hood",
+        "motorized",
+        "onmotor",
+        "rotate",
+        "start",
+        "wire"
+      ]
+    ],
+    "втягивающее реле": [
+      2,
+      [
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "move",
+        "onmotor",
+        "relay",
+        "relay_device",
+        "start",
+        "switch",
+        "wire"
+      ]
+    ],
+    "щётки стартера": [
+      1,
+      [
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "motorized",
+        "onmotor",
+        "start",
+        "wire"
+      ]
+    ],
+    "замок зажигания": [
+      2,
+      [
+        "cabin",
+        "control",
+        "driver",
+        "electric",
+        "energy",
+        "locks",
+        "start",
+        "switch",
+        "vehicle_key",
+        "wire"
+      ]
+    ],
+    "иммобилайзер": [
+      1,
+      [
+        "access",
+        "cabin",
+        "electric",
+        "energy",
+        "start",
+        "vehicle_key",
+        "wire"
+      ]
+    ],
+    "батарейка брелока": [
+      2,
+      [
+        "access",
+        "doors",
+        "electric",
+        "electricity",
+        "key",
+        "lock",
+        "store",
+        "vehicle_key"
+      ]
+    ],
+    "предохранитель": [
+      3,
+      [
+        "electric",
+        "energy",
+        "fuses",
+        "hood",
+        "power",
+        "under_voltage",
+        "wire"
+      ]
+    ],
+    "катушка зажигания": [
+      3,
+      [
+        "drive",
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "motor",
+        "onmotor",
+        "spark",
+        "start",
+        "wire"
+      ]
+    ],
+    "свечи зажигания": [
+      6,
+      [
+        "drive",
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "motor",
+        "onmotor",
+        "shake",
+        "spark",
+        "start",
+        "wire"
+      ]
+    ],
+    "высоковольтные провода": [
+      1,
+      [
+        "attach",
+        "drive",
+        "electric",
+        "front",
+        "hood",
+        "motor",
+        "onmotor",
+        "spark",
+        "wire"
+      ]
+    ],
+    "датчик положения коленвала": [
+      1,
+      [
+        "drive",
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "motor",
+        "onmotor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "start",
+        "wire"
+      ]
+    ],
+    "топливный насос": [
+      3,
+      [
+        "contains_fluid",
+        "drive",
+        "electric",
+        "electricmotor",
+        "energy",
+        "fluid",
+        "fuel",
+        "motor",
+        "motorized",
+        "pump",
+        "rear",
+        "reservoir",
+        "start",
+        "wire"
+      ]
+    ],
+    "топливный бак": [
+      2,
+      [
+        "contains_fluid",
+        "drive",
+        "fluid",
+        "fuel",
+        "rear",
+        "tank",
+        "under"
+      ]
+    ],
+    "крышка бензобака": [
+      1,
+      [
+        "body",
+        "doors",
+        "drive",
+        "external",
+        "filler",
+        "fuel",
+        "rear",
+        "seal"
+      ]
+    ],
+    "топливный фильтр": [
+      2,
+      [
+        "contains_fluid",
+        "drive",
+        "filter",
+        "fluid",
+        "fuel",
+        "motor",
+        "pipe",
+        "under"
+      ]
+    ],
+    "топливная форсунка": [
+      2,
+      [
+        "contains_fluid",
+        "drive",
+        "electric",
+        "front",
+        "fuel",
+        "hood",
+        "motor",
+        "onmotor",
+        "valve",
+        "wire"
+      ]
+    ],
+    "воздушный фильтр двигателя": [
+      4,
+      [
+        "air",
+        "drive",
+        "filter",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor"
+      ]
+    ],
+    "дроссельная заслонка": [
+      2,
+      [
+        "air",
+        "drive",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "move",
+        "onmotor",
+        "valve"
+      ]
+    ],
+    "впускной коллектор": [
+      2,
+      [
+        "air",
+        "drive",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "onmotor"
+      ]
+    ],
+    "датчик расхода воздуха": [
+      2,
+      [
+        "drive",
+        "electric",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "турбокомпрессор": [
+      1,
+      [
+        "air",
+        "drive",
+        "exhaust",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "onmotor",
+        "rotate"
+      ]
+    ],
+    "ремень ГРМ": [
+      3,
+      [
+        "belt",
+        "drive",
+        "front",
+        "gear",
+        "hood",
+        "motor",
+        "onmotor",
+        "rotate",
+        "rubber",
+        "strap",
+        "tension",
+        "timing"
+      ]
+    ],
+    "цепь ГРМ": [
+      2,
+      [
+        "drive",
+        "front",
+        "gear",
+        "hood",
+        "motor",
+        "onmotor",
+        "rotate",
+        "tension",
+        "timing"
+      ]
+    ],
+    "натяжной ролик": [
+      1,
+      [
+        "belt",
+        "drive",
+        "front",
+        "hood",
+        "motor",
+        "onmotor",
+        "rotate"
+      ]
+    ],
+    "опора двигателя": [
+      3,
+      [
+        "drive",
+        "front",
+        "hold",
+        "hood",
+        "motor",
+        "onmotor",
+        "rubber",
+        "shake",
+        "support"
+      ]
+    ],
+    "масляный фильтр": [
+      2,
+      [
+        "contains_fluid",
+        "drive",
+        "filter",
+        "fluid",
+        "front",
+        "hood",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "pipe"
+      ]
+    ],
+    "масляный насос": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "fluid",
+        "front",
+        "hood",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "pump",
+        "rotate"
+      ]
+    ],
+    "датчик давления масла": [
+      2,
+      [
+        "contains_fluid",
+        "drive",
+        "electric",
+        "front",
+        "hood",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "panel",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "прокладка клапанной крышки": [
+      2,
+      [
+        "drive",
+        "front",
+        "gasket",
+        "hood",
+        "leak",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "rubber",
+        "seal"
+      ]
+    ],
+    "масляный поддон": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "fluid",
+        "front",
+        "leak",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "tank",
+        "under"
+      ]
+    ],
+    "поршневые кольца": [
+      1,
+      [
+        "drive",
+        "front",
+        "hood",
+        "lube",
+        "motor",
+        "move",
+        "oil",
+        "onmotor",
+        "seal"
+      ]
+    ],
+    "прокладка головки блока": [
+      2,
+      [
+        "cool",
+        "drive",
+        "front",
+        "gasket",
+        "hood",
+        "leak",
+        "motor",
+        "onmotor",
+        "seal"
+      ]
+    ],
+    "радиатор двигателя": [
+      6,
+      [
+        "contains_fluid",
+        "cool",
+        "cooler",
+        "drive",
+        "front",
+        "hood",
+        "leak"
+      ]
+    ],
+    "термостат": [
+      6,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "front",
+        "hood",
+        "valve"
+      ]
+    ],
+    "вентилятор радиатора": [
+      3,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "electric",
+        "electricmotor",
+        "fan",
+        "front",
+        "hood",
+        "motorized",
+        "rotate",
+        "wire"
+      ]
+    ],
+    "помпа охлаждения": [
+      3,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "fluid",
+        "front",
+        "hood",
+        "onmotor",
+        "pump",
+        "rotate"
+      ]
+    ],
+    "патрубок охлаждения": [
+      2,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "fluid",
+        "fluidpart",
+        "front",
+        "hood",
+        "leak",
+        "pipe",
+        "rubber"
+      ]
+    ],
+    "расширительный бачок": [
+      2,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "fluid",
+        "front",
+        "hood",
+        "leak",
+        "tank"
+      ]
+    ],
+    "крышка расширительного бачка": [
+      1,
+      [
+        "cool",
+        "drive",
+        "filler",
+        "front",
+        "hood",
+        "seal",
+        "valve"
+      ]
+    ],
+    "датчик температуры двигателя": [
+      2,
+      [
+        "cool",
+        "drive",
+        "electric",
+        "front",
+        "hood",
+        "motor",
+        "panel",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "глушитель": [
+      3,
+      [
+        "drive",
+        "exhaust",
+        "noise",
+        "rear",
+        "under"
+      ]
+    ],
+    "катализатор": [
+      2,
+      [
+        "drive",
+        "exhaust",
+        "under"
+      ]
+    ],
+    "выпускной коллектор": [
+      1,
+      [
+        "drive",
+        "exhaust",
+        "front",
+        "hood",
+        "motor",
+        "onmotor"
+      ]
+    ],
+    "кислородный датчик": [
+      1,
+      [
+        "drive",
+        "electric",
+        "exhaust",
+        "motor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "under",
+        "wire"
+      ]
+    ],
+    "компрессор кондиционера": [
+      3,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "front",
+        "hood",
+        "rotate"
+      ]
+    ],
+    "контур хладагента": [
+      2,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "fluid",
+        "front",
+        "hood",
+        "leak",
+        "pipe"
+      ]
+    ],
+    "конденсатор кондиционера": [
+      1,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "cooler",
+        "front",
+        "hood"
+      ]
+    ],
+    "испаритель кондиционера": [
+      2,
+      [
+        "ac",
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "cool_air",
+        "cooler"
+      ]
+    ],
+    "дренаж кондиционера": [
+      1,
+      [
+        "ac",
+        "ac_water",
+        "cabin",
+        "climate",
+        "comfort",
+        "fluid",
+        "pipe",
+        "under"
+      ]
+    ],
+    "салонный фильтр": [
+      6,
+      [
+        "air",
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "filter",
+        "vent"
+      ]
+    ],
+    "радиатор печки": [
+      3,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "contains_fluid",
+        "heat",
+        "heating",
+        "leak"
+      ]
+    ],
+    "вентилятор печки": [
+      3,
+      [
+        "air_path",
+        "blower",
+        "cabin",
+        "climate",
+        "comfort",
+        "electric",
+        "electricmotor",
+        "fan",
+        "motorized",
+        "rotate",
+        "vent",
+        "wire"
+      ]
+    ],
+    "резистор вентилятора печки": [
+      2,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "electric",
+        "vent",
+        "wire"
+      ]
+    ],
+    "заслонка отопителя": [
+      2,
+      [
+        "air",
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "heating",
+        "move",
+        "valve",
+        "vent"
+      ]
+    ],
+    "датчик температуры салона": [
+      1,
+      [
+        "cabin",
+        "climate",
+        "comfort",
+        "electric",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "насос омывателя": [
+      3,
+      [
+        "contains_fluid",
+        "electric",
+        "electricmotor",
+        "fluid",
+        "front",
+        "hood",
+        "motorized",
+        "outside",
+        "pump",
+        "visibility",
+        "wash",
+        "washer_liquid",
+        "wire"
+      ]
+    ],
+    "форсунка омывателя": [
+      3,
+      [
+        "contains_fluid",
+        "external",
+        "fluid",
+        "front",
+        "outside",
+        "pipe",
+        "visibility",
+        "wash",
+        "washer_liquid"
+      ]
+    ],
+    "бачок омывателя": [
+      2,
+      [
+        "contains_fluid",
+        "fluid",
+        "front",
+        "hood",
+        "leak",
+        "outside",
+        "tank",
+        "visibility",
+        "wash",
+        "washer_liquid"
+      ]
+    ],
+    "щётки стеклоочистителя": [
+      4,
+      [
+        "external",
+        "front",
+        "glass",
+        "glass_clean",
+        "move",
+        "outside",
+        "rubber",
+        "visibility",
+        "wipe"
+      ]
+    ],
+    "трапеция дворников": [
+      2,
+      [
+        "front",
+        "gear",
+        "glass_clean",
+        "hood",
+        "move",
+        "outside",
+        "rotate",
+        "visibility",
+        "wipe"
+      ]
+    ],
+    "мотор стеклоочистителя": [
+      3,
+      [
+        "electric",
+        "electricmotor",
+        "front",
+        "glass_clean",
+        "hood",
+        "motorized",
+        "move",
+        "outside",
+        "rotate",
+        "visibility",
+        "wipe",
+        "wire"
+      ]
+    ],
+    "датчик дождя": [
+      2,
+      [
+        "electric",
+        "front",
+        "glass",
+        "glass_clean",
+        "outside",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "visibility",
+        "wipe",
+        "wire"
+      ]
+    ],
+    "обогрев заднего стекла": [
+      2,
+      [
+        "electric",
+        "glass",
+        "heat",
+        "outside",
+        "rear",
+        "visibility",
+        "wire"
+      ]
+    ],
+    "лобовое стекло": [
+      2,
+      [
+        "body",
+        "external",
+        "front",
+        "glass",
+        "outside",
+        "sealglass",
+        "visibility",
+        "window_pane"
+      ]
+    ],
+    "наружное зеркало": [
+      2,
+      [
+        "door",
+        "doors",
+        "external",
+        "mirror",
+        "outside",
+        "visibility"
+      ]
+    ],
+    "салонное зеркало": [
+      1,
+      [
+        "cabin",
+        "glass",
+        "mirror",
+        "outside",
+        "visibility"
+      ]
+    ],
+    "электропривод зеркала": [
+      1,
+      [
+        "door",
+        "doors",
+        "electric",
+        "electricmotor",
+        "inside_a_door",
+        "mirror",
+        "motorized",
+        "outside",
+        "wire"
+      ]
+    ],
+    "лампа ближнего света": [
+      6,
+      [
+        "electric",
+        "external",
+        "forward_light",
+        "front",
+        "glow",
+        "headlight",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "wire"
+      ]
+    ],
+    "лампа дальнего света": [
+      2,
+      [
+        "electric",
+        "external",
+        "forward_light",
+        "front",
+        "glow",
+        "headlight",
+        "high",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "wire"
+      ]
+    ],
+    "корпус фары": [
+      2,
+      [
+        "body",
+        "external",
+        "front",
+        "glow",
+        "headlight",
+        "light",
+        "optics",
+        "outside",
+        "seal"
+      ]
+    ],
+    "корректор фар": [
+      2,
+      [
+        "electric",
+        "front",
+        "glow",
+        "headlight",
+        "light",
+        "lighting_switch",
+        "move",
+        "optics",
+        "outside",
+        "wire"
+      ]
+    ],
+    "предохранитель фар": [
+      2,
+      [
+        "electric",
+        "front",
+        "fuses",
+        "glow",
+        "headlight",
+        "hood",
+        "light",
+        "optics",
+        "outside",
+        "under_voltage",
+        "wire"
+      ]
+    ],
+    "переключатель света": [
+      1,
+      [
+        "cabin",
+        "control",
+        "driver",
+        "driverinput",
+        "electric",
+        "glow",
+        "headlight",
+        "light",
+        "lighting_switch",
+        "optics",
+        "outside",
+        "switch",
+        "wire"
+      ]
+    ],
+    "задний фонарь": [
+      2,
+      [
+        "electric",
+        "external",
+        "glow",
+        "illum_rear",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "rear",
+        "shine",
+        "signal",
+        "wire"
+      ]
+    ],
+    "лампа указателя поворота": [
+      3,
+      [
+        "electric",
+        "external",
+        "glow",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "signal",
+        "turn",
+        "wire"
+      ]
+    ],
+    "подрулевой переключатель": [
+      2,
+      [
+        "cabin",
+        "control",
+        "driver",
+        "driverinput",
+        "electric",
+        "glow",
+        "lighting_switch",
+        "outside",
+        "signal",
+        "switch",
+        "turn",
+        "wire"
+      ]
+    ],
+    "лампа стоп-сигнала": [
+      2,
+      [
+        "electric",
+        "external",
+        "glow",
+        "illum_rear",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "rear",
+        "running",
+        "shine",
+        "signal",
+        "stop",
+        "wire"
+      ]
+    ],
+    "выключатель стоп-сигналов": [
+      2,
+      [
+        "cabin",
+        "controller",
+        "driver",
+        "electric",
+        "glow",
+        "lighting_switch",
+        "optics",
+        "outside",
+        "running",
+        "signal",
+        "stop",
+        "switch",
+        "wire"
+      ]
+    ],
+    "лампа подсветки номера": [
+      2,
+      [
+        "electric",
+        "external",
+        "glow",
+        "illum_rear",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "rear",
+        "shine",
+        "wire"
+      ]
+    ],
+    "плафон салона": [
+      1,
+      [
+        "cabin",
+        "electric",
+        "glow",
+        "lamp",
+        "light",
+        "outside",
+        "roof",
+        "shine",
+        "wire"
+      ]
+    ],
+    "спидометр": [
+      2,
+      [
+        "cabin",
+        "dash",
+        "driver",
+        "electric",
+        "panel",
+        "read",
+        "show",
+        "travel",
+        "wire"
+      ]
+    ],
+    "указатель уровня топлива": [
+      1,
+      [
+        "cabin",
+        "contains_fluid",
+        "dash",
+        "drive",
+        "driver",
+        "electric",
+        "fuel",
+        "panel",
+        "read",
+        "show",
+        "wire"
+      ]
+    ],
+    "указатель температуры": [
+      2,
+      [
+        "cabin",
+        "cool",
+        "dash",
+        "drive",
+        "driver",
+        "electric",
+        "panel",
+        "read",
+        "show",
+        "wire"
+      ]
+    ],
+    "подсветка приборной панели": [
+      2,
+      [
+        "cabin",
+        "dash",
+        "driver",
+        "electric",
+        "glow",
+        "lamp",
+        "light",
+        "outside",
+        "shine",
+        "wire"
+      ]
+    ],
+    "датчик парковки": [
+      2,
+      [
+        "alert",
+        "electric",
+        "external",
+        "parking",
+        "read",
+        "rear",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "камера заднего вида": [
+      2,
+      [
+        "electric",
+        "external",
+        "outside",
+        "parking",
+        "rear",
+        "visibility",
+        "wire"
+      ]
+    ],
+    "звуковой сигнал": [
+      2,
+      [
+        "electric",
+        "front",
+        "hood",
+        "sound",
+        "wire"
+      ]
+    ],
+    "динамик": [
+      2,
+      [
+        "audio",
+        "cabin",
+        "comfort",
+        "door",
+        "doors",
+        "electric",
+        "sound",
+        "wire"
+      ]
+    ],
+    "магнитола": [
+      2,
+      [
+        "audio",
+        "cabin",
+        "comfort",
+        "control",
+        "dash",
+        "electric",
+        "wire"
+      ]
+    ],
+    "розетка прикуривателя": [
+      1,
+      [
+        "auto_power",
+        "cabin",
+        "electric",
+        "energy",
+        "power",
+        "wire"
+      ]
+    ],
+    "обогрев сиденья": [
+      2,
+      [
+        "cabin",
+        "comfort",
+        "electric",
+        "heat",
+        "seat",
+        "wire"
+      ]
+    ],
+    "механизм регулировки сиденья": [
+      1,
+      [
+        "cabin",
+        "comfort",
+        "hold",
+        "move",
+        "seat"
+      ]
+    ],
+    "ремень безопасности": [
+      2,
+      [
+        "belt",
+        "cabin",
+        "comfort",
+        "hold",
+        "move",
+        "safety",
+        "strap",
+        "tension"
+      ]
+    ],
+    "подушка безопасности": [
+      1,
+      [
+        "cabin",
+        "comfort",
+        "electric",
+        "safety",
+        "wire"
+      ]
+    ],
+    "дверной замок": [
+      2,
+      [
+        "access",
+        "body",
+        "central_locking",
+        "door",
+        "door_object",
+        "doors",
+        "inside_a_door",
+        "lock",
+        "locks",
+        "move"
+      ]
+    ],
+    "актуатор замка": [
+      2,
+      [
+        "access",
+        "central_locking",
+        "door",
+        "door_object",
+        "doors",
+        "electric",
+        "inside_a_door",
+        "lock",
+        "motorized",
+        "move",
+        "wire"
+      ]
+    ],
+    "внутренняя ручка двери": [
+      2,
+      [
+        "access",
+        "cabin",
+        "control",
+        "door",
+        "door_object",
+        "doors",
+        "move"
+      ]
+    ],
+    "петля двери": [
+      2,
+      [
+        "attach",
+        "body",
+        "door",
+        "door_object",
+        "doors",
+        "hold",
+        "joint",
+        "mechanism",
+        "move"
+      ]
+    ],
+    "уплотнитель двери": [
+      2,
+      [
+        "body",
+        "door",
+        "door_object",
+        "doors",
+        "gasket",
+        "insulate",
+        "rubber",
+        "seal"
+      ]
+    ],
+    "концевик двери": [
+      2,
+      [
+        "alert",
+        "controller",
+        "door",
+        "door_object",
+        "doors",
+        "electric",
+        "switch",
+        "wire"
+      ]
+    ],
+    "мотор стеклоподъёмника": [
+      3,
+      [
+        "door",
+        "door_object",
+        "doors",
+        "electric",
+        "electricmotor",
+        "inside_a_door",
+        "motorized",
+        "outside",
+        "rotate",
+        "window",
+        "wire"
+      ]
+    ],
+    "механизм стеклоподъёмника": [
+      2,
+      [
+        "door",
+        "door_object",
+        "doors",
+        "hold",
+        "inside_a_door",
+        "move",
+        "outside",
+        "window"
+      ]
+    ],
+    "кнопка стеклоподъёмника": [
+      1,
+      [
+        "cabin",
+        "control",
+        "controller",
+        "door",
+        "door_object",
+        "doors",
+        "driverinput",
+        "electric",
+        "inside_a_door",
+        "outside",
+        "switch",
+        "window",
+        "wire"
+      ]
+    ],
+    "замок багажника": [
+      1,
+      [
+        "access",
+        "body",
+        "boot",
+        "doors",
+        "lock",
+        "locks",
+        "rear"
+      ]
+    ],
+    "упор крышки багажника": [
+      1,
+      [
+        "body",
+        "boot",
+        "doors",
+        "hold",
+        "mechanism",
+        "move",
+        "rear"
+      ]
+    ],
+    "уплотнитель багажника": [
+      1,
+      [
+        "body",
+        "boot",
+        "doors",
+        "gasket",
+        "insulate",
+        "rear",
+        "rubber",
+        "seal"
+      ]
+    ],
+    "шина": [
+      6,
+      [
+        "axle",
+        "external",
+        "loadbearing",
+        "on_wheel",
+        "rotate",
+        "rubber",
+        "running",
+        "surface",
+        "tire",
+        "wheel"
+      ]
+    ],
+    "вентиль шины": [
+      1,
+      [
+        "axle",
+        "external",
+        "on_wheel",
+        "rotate",
+        "running",
+        "seal",
+        "tire",
+        "valve",
+        "wheel"
+      ]
+    ],
+    "диск колеса": [
+      3,
+      [
+        "axle",
+        "external",
+        "loadbearing",
+        "on_wheel",
+        "rotate",
+        "running",
+        "shake",
+        "wheel"
+      ]
+    ],
+    "балансировка колеса": [
+      2,
+      [
+        "axle",
+        "balance",
+        "external",
+        "on_wheel",
+        "rotate",
+        "running",
+        "shake",
+        "tire",
+        "wheel"
+      ]
+    ],
+    "ступичный подшипник": [
+      3,
+      [
+        "axle",
+        "balance",
+        "bearingpart",
+        "hold",
+        "joint",
+        "noise",
+        "rotate",
+        "running",
+        "wheel"
+      ]
+    ],
+    "датчик давления в шине": [
+      1,
+      [
+        "axle",
+        "electric",
+        "on_wheel",
+        "read",
+        "running",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "tire",
+        "wheel",
+        "wire"
+      ]
+    ],
+    "углы установки колёс": [
+      2,
+      [
+        "axle",
+        "chassis",
+        "running",
+        "steer",
+        "tire",
+        "wheel"
+      ]
+    ],
+    "тормозные колодки": [
+      6,
+      [
+        "friction",
+        "noise",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "тормозной диск": [
+      3,
+      [
+        "friction",
+        "rotate",
+        "running",
+        "shake",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "суппорт": [
+      3,
+      [
+        "hold",
+        "move",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "тормозной шланг": [
+      2,
+      [
+        "contains_fluid",
+        "fluid",
+        "fluidpart",
+        "leak",
+        "pipe",
+        "rubber",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "датчик ABS": [
+      2,
+      [
+        "electric",
+        "read",
+        "running",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "stop",
+        "wheel",
+        "wire"
+      ]
+    ],
+    "главный тормозной цилиндр": [
+      2,
+      [
+        "contains_fluid",
+        "front",
+        "hood",
+        "leak",
+        "running",
+        "stop"
+      ]
+    ],
+    "вакуумный усилитель тормозов": [
+      1,
+      [
+        "front",
+        "hood",
+        "running",
+        "stop"
+      ]
+    ],
+    "стояночный тормоз": [
+      2,
+      [
+        "brakehand",
+        "hold",
+        "rear",
+        "running",
+        "stop"
+      ]
+    ],
+    "педаль тормоза": [
+      1,
+      [
+        "cabin",
+        "control",
+        "driver",
+        "press",
+        "running",
+        "stop"
+      ]
+    ],
+    "амортизатор": [
+      6,
+      [
+        "axle",
+        "chassis",
+        "chassis_damping",
+        "leak",
+        "move",
+        "running",
+        "support",
+        "wheel"
+      ]
+    ],
+    "пружина подвески": [
+      3,
+      [
+        "axle",
+        "chassis",
+        "chassis_damping",
+        "hold",
+        "loadbearing",
+        "move",
+        "running",
+        "wheel"
+      ]
+    ],
+    "шаровая опора": [
+      3,
+      [
+        "attach",
+        "axle",
+        "chassis",
+        "joint",
+        "loadbearing",
+        "move",
+        "running",
+        "steer",
+        "wheel"
+      ]
+    ],
+    "стойка стабилизатора": [
+      2,
+      [
+        "attach",
+        "axle",
+        "chassis",
+        "move",
+        "noise",
+        "running",
+        "wheel"
+      ]
+    ],
+    "сайлентблок": [
+      2,
+      [
+        "axle",
+        "chassis",
+        "chassis_damping",
+        "rubber",
+        "running",
+        "support",
+        "wheel"
+      ]
+    ],
+    "рулевой наконечник": [
+      2,
+      [
+        "attach",
+        "joint",
+        "move",
+        "running",
+        "steer",
+        "wheel"
+      ]
+    ],
+    "рулевая рейка": [
+      3,
+      [
+        "front",
+        "move",
+        "running",
+        "steer",
+        "under"
+      ]
+    ],
+    "усилитель руля": [
+      3,
+      [
+        "front",
+        "hood",
+        "running",
+        "steer"
+      ]
+    ],
+    "насос гидроусилителя": [
+      2,
+      [
+        "contains_fluid",
+        "fluid",
+        "front",
+        "hood",
+        "pump",
+        "rotate",
+        "running",
+        "steer"
+      ]
+    ],
+    "рулевое колесо": [
+      1,
+      [
+        "cabin",
+        "control",
+        "driver",
+        "rotate",
+        "running",
+        "steer"
+      ]
+    ],
+    "наружный ШРУС": [
+      3,
+      [
+        "driveline",
+        "gear",
+        "joint",
+        "noise",
+        "rotate",
+        "rotor",
+        "trans",
+        "wheel"
+      ]
+    ],
+    "приводной вал": [
+      2,
+      [
+        "driveline",
+        "gear",
+        "rotate",
+        "rotor",
+        "trans",
+        "under",
+        "wheel"
+      ]
+    ],
+    "карданный вал": [
+      1,
+      [
+        "driveline",
+        "gear",
+        "rotate",
+        "rotor",
+        "shake",
+        "trans",
+        "under"
+      ]
+    ],
+    "диск сцепления": [
+      3,
+      [
+        "clutch",
+        "driveline",
+        "friction",
+        "front",
+        "gear",
+        "rotate",
+        "rotor",
+        "trans"
+      ]
+    ],
+    "выжимной подшипник": [
+      2,
+      [
+        "bearingpart",
+        "clutch",
+        "driveline",
+        "front",
+        "joint",
+        "noise",
+        "rotate"
+      ]
+    ],
+    "гидропривод сцепления": [
+      2,
+      [
+        "clutch",
+        "contains_fluid",
+        "driveline",
+        "fluid",
+        "front",
+        "hood",
+        "leak",
+        "pipe"
+      ]
+    ],
+    "педаль сцепления": [
+      1,
+      [
+        "cabin",
+        "clutch",
+        "control",
+        "driveline",
+        "driver",
+        "press"
+      ]
+    ],
+    "синхронизатор КПП": [
+      2,
+      [
+        "driveline",
+        "rotate",
+        "rotor",
+        "shift",
+        "trans"
+      ]
+    ],
+    "механизм выбора передач": [
+      2,
+      [
+        "driveline",
+        "move",
+        "shift"
+      ]
+    ],
+    "рычаг переключения передач": [
+      1,
+      [
+        "cabin",
+        "control",
+        "driveline",
+        "driver",
+        "move",
+        "shift"
+      ]
+    ],
+    "автоматическая коробка передач": [
+      2,
+      [
+        "driveline",
+        "gear",
+        "rotate",
+        "rotor",
+        "shift",
+        "trans"
+      ]
+    ],
+    "провод массы": [
+      1,
+      [
+        "attach",
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "power",
+        "start",
+        "wire"
+      ]
+    ],
+    "реле стартера": [
+      1,
+      [
+        "electric",
+        "energy",
+        "front",
+        "hood",
+        "relay",
+        "relay_device",
+        "start",
+        "switch",
+        "wire"
+      ]
+    ],
+    "топливная магистраль": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "fluid",
+        "fluidpart",
+        "fuel",
+        "leak",
+        "pipe",
+        "under"
+      ]
+    ],
+    "впускной патрубок": [
+      1,
+      [
+        "air",
+        "drive",
+        "fluid",
+        "fluidpart",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "pipe",
+        "rubber"
+      ]
+    ],
+    "интеркулер": [
+      1,
+      [
+        "air",
+        "cool_air",
+        "cooler",
+        "drive",
+        "front",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor"
+      ]
+    ],
+    "свечи накаливания": [
+      1,
+      [
+        "drive",
+        "electric",
+        "energy",
+        "front",
+        "heat",
+        "hood",
+        "motor",
+        "onmotor",
+        "start",
+        "wire"
+      ]
+    ],
+    "клапан вентиляции картера": [
+      1,
+      [
+        "drive",
+        "front",
+        "hood",
+        "intake",
+        "motor",
+        "onmotor",
+        "valve"
+      ]
+    ],
+    "маслосъёмные колпачки": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "front",
+        "hood",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "rubber",
+        "seal"
+      ]
+    ],
+    "приводной ремень": [
+      1,
+      [
+        "belt",
+        "front",
+        "gear",
+        "hood",
+        "onmotor",
+        "rotate",
+        "rubber",
+        "strap",
+        "tension"
+      ]
+    ],
+    "топливный фильтр в баке": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "filter",
+        "fluid",
+        "fuel",
+        "pipe",
+        "rear",
+        "reservoir"
+      ]
+    ],
+    "выхлопная труба": [
+      1,
+      [
+        "drive",
+        "exhaust",
+        "noise",
+        "rear",
+        "under"
+      ]
+    ],
+    "резонатор": [
+      1,
+      [
+        "drive",
+        "exhaust",
+        "noise",
+        "under"
+      ]
+    ],
+    "гофра глушителя": [
+      1,
+      [
+        "drive",
+        "exhaust",
+        "noise",
+        "under"
+      ]
+    ],
+    "шланг омывателя": [
+      1,
+      [
+        "contains_fluid",
+        "fluid",
+        "fluidpart",
+        "front",
+        "hood",
+        "outside",
+        "pipe",
+        "rubber",
+        "visibility",
+        "wash",
+        "washer_liquid"
+      ]
+    ],
+    "реле стеклоочистителя": [
+      1,
+      [
+        "electric",
+        "front",
+        "glass_clean",
+        "hood",
+        "outside",
+        "relay",
+        "relay_device",
+        "switch",
+        "visibility",
+        "wipe",
+        "wire"
+      ]
+    ],
+    "кран печки": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "contains_fluid",
+        "fluid",
+        "heating",
+        "leak",
+        "pipe",
+        "valve"
+      ]
+    ],
+    "трос отопителя": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "cable",
+        "climate",
+        "comfort",
+        "control",
+        "heating",
+        "move",
+        "tension"
+      ]
+    ],
+    "заднее стекло": [
+      1,
+      [
+        "body",
+        "external",
+        "glass",
+        "heat",
+        "outside",
+        "rear",
+        "sealglass",
+        "visibility",
+        "window_pane"
+      ]
+    ],
+    "боковое стекло": [
+      1,
+      [
+        "body",
+        "door",
+        "door_object",
+        "doors",
+        "external",
+        "glass",
+        "move",
+        "outside",
+        "sealglass",
+        "visibility",
+        "window_pane"
+      ]
+    ],
+    "рассеиватель фары": [
+      1,
+      [
+        "external",
+        "front",
+        "glow",
+        "headlight",
+        "light",
+        "optics",
+        "outside"
+      ]
+    ],
+    "противотуманная фара": [
+      1,
+      [
+        "electric",
+        "external",
+        "forward_light",
+        "front",
+        "glow",
+        "headlight",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "wire"
+      ]
+    ],
+    "реле поворотников": [
+      1,
+      [
+        "cabin",
+        "electric",
+        "glow",
+        "lighting_switch",
+        "optics",
+        "outside",
+        "relay",
+        "relay_device",
+        "signal",
+        "switch",
+        "turn",
+        "wire"
+      ]
+    ],
+    "светодиодная лента ходовых огней": [
+      1,
+      [
+        "electric",
+        "external",
+        "front",
+        "glow",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "wire"
+      ]
+    ],
+    "парктроник": [
+      1,
+      [
+        "alert",
+        "electric",
+        "parking",
+        "rear",
+        "sensing_device",
+        "wire"
+      ]
+    ],
+    "экран мультимедиа": [
+      1,
+      [
+        "audio",
+        "cabin",
+        "comfort",
+        "dash",
+        "electric",
+        "read",
+        "show",
+        "wire"
+      ]
+    ],
+    "динамик сигнализации": [
+      1,
+      [
+        "electric",
+        "front",
+        "hood",
+        "sound",
+        "wire"
+      ]
+    ],
+    "регулятор обдува": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "control",
+        "dash",
+        "electric",
+        "switch",
+        "vent",
+        "wire"
+      ]
+    ],
+    "защёлка бардачка": [
+      1,
+      [
+        "cabin",
+        "dash",
+        "driverinput",
+        "hold",
+        "locks",
+        "move"
+      ]
+    ],
+    "крепление сиденья": [
+      1,
+      [
+        "attach",
+        "cabin",
+        "comfort",
+        "hold",
+        "seat"
+      ]
+    ],
+    "застёжка ремня безопасности": [
+      1,
+      [
+        "cabin",
+        "comfort",
+        "driverinput",
+        "hold",
+        "locks",
+        "move",
+        "safety",
+        "seat"
+      ]
+    ],
+    "блок центрального замка": [
+      1,
+      [
+        "access",
+        "cabin",
+        "central_locking",
+        "doors",
+        "electric",
+        "lock",
+        "wire"
+      ]
+    ],
+    "наружная ручка двери": [
+      1,
+      [
+        "access",
+        "body",
+        "control",
+        "door",
+        "door_object",
+        "doors",
+        "exterior_trim",
+        "external",
+        "move"
+      ]
+    ],
+    "трос стеклоподъёмника": [
+      1,
+      [
+        "cable",
+        "door",
+        "door_object",
+        "doors",
+        "inside_a_door",
+        "move",
+        "outside",
+        "tension",
+        "window"
+      ]
+    ],
+    "ограничитель двери": [
+      1,
+      [
+        "body",
+        "door",
+        "door_object",
+        "doors",
+        "hold",
+        "mechanism",
+        "move"
+      ]
+    ],
+    "личинка замка двери": [
+      1,
+      [
+        "access",
+        "body",
+        "central_locking",
+        "door",
+        "door_object",
+        "doors",
+        "lock",
+        "move",
+        "vehicle_key"
+      ]
+    ],
+    "замок капота": [
+      1,
+      [
+        "body",
+        "doors",
+        "front",
+        "hold",
+        "hood",
+        "lock_part",
+        "locks"
+      ]
+    ],
+    "упор капота": [
+      1,
+      [
+        "body",
+        "doors",
+        "front",
+        "hold",
+        "hood",
+        "lock_part",
+        "mechanism"
+      ]
+    ],
+    "трос капота": [
+      1,
+      [
+        "body",
+        "cable",
+        "control",
+        "doors",
+        "front",
+        "hood",
+        "lock_part",
+        "move",
+        "tension"
+      ]
+    ],
+    "бампер": [
+      1,
+      [
+        "body",
+        "exterior_trim",
+        "external"
+      ]
+    ],
+    "крыло": [
+      1,
+      [
+        "body",
+        "exterior_trim",
+        "external",
+        "wheel"
+      ]
+    ],
+    "подкрылок": [
+      1,
+      [
+        "body",
+        "exterior_trim",
+        "wheel"
+      ]
+    ],
+    "крепёж колеса": [
+      1,
+      [
+        "attach",
+        "axle",
+        "external",
+        "hold",
+        "on_wheel",
+        "rotate",
+        "running",
+        "wheel"
+      ]
+    ],
+    "ступица": [
+      1,
+      [
+        "axle",
+        "balance",
+        "bearingpart",
+        "hold",
+        "loadbearing",
+        "rotate",
+        "running",
+        "wheel"
+      ]
+    ],
+    "трос стояночного тормоза": [
+      1,
+      [
+        "brakehand",
+        "cable",
+        "move",
+        "rear",
+        "running",
+        "stop",
+        "tension",
+        "under"
+      ]
+    ],
+    "тормозная трубка": [
+      1,
+      [
+        "contains_fluid",
+        "fluid",
+        "fluidpart",
+        "leak",
+        "pipe",
+        "running",
+        "stop",
+        "under"
+      ]
+    ],
+    "направляющие суппорта": [
+      1,
+      [
+        "move",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "опорный подшипник стойки": [
+      1,
+      [
+        "axle",
+        "bearingpart",
+        "chassis",
+        "joint",
+        "rotate",
+        "running",
+        "steer",
+        "wheel"
+      ]
+    ],
+    "втулка стабилизатора": [
+      1,
+      [
+        "axle",
+        "chassis",
+        "hold",
+        "rubber",
+        "running",
+        "wheel"
+      ]
+    ],
+    "рычаг подвески": [
+      1,
+      [
+        "attach",
+        "axle",
+        "chassis",
+        "move",
+        "running",
+        "wheel"
+      ]
+    ],
+    "рулевая тяга": [
+      1,
+      [
+        "attach",
+        "front",
+        "move",
+        "running",
+        "steer",
+        "wheel"
+      ]
+    ],
+    "пыльник ШРУСа": [
+      1,
+      [
+        "driveline",
+        "insulate",
+        "rotate",
+        "rubber",
+        "seal",
+        "trans",
+        "wheel"
+      ]
+    ],
+    "рабочий цилиндр сцепления": [
+      1,
+      [
+        "clutch",
+        "contains_fluid",
+        "driveline",
+        "fluid",
+        "hood",
+        "leak",
+        "move",
+        "pipe",
+        "trans"
+      ]
+    ],
+    "трос сцепления": [
+      1,
+      [
+        "cable",
+        "clutch",
+        "driveline",
+        "front",
+        "hood",
+        "move",
+        "tension",
+        "trans"
+      ]
+    ],
+    "трос выбора передач": [
+      1,
+      [
+        "cable",
+        "driveline",
+        "hood",
+        "move",
+        "shift",
+        "tension",
+        "trans"
+      ]
+    ],
+    "опора коробки передач": [
+      1,
+      [
+        "driveline",
+        "hold",
+        "rubber",
+        "support",
+        "trans",
+        "under"
+      ]
+    ],
+    "датчик уровня топлива": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "electric",
+        "fluid",
+        "fuel",
+        "panel",
+        "read",
+        "rear",
+        "reservoir",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "tank",
+        "wire"
+      ]
+    ],
+    "реле топливного насоса": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "electric",
+        "energy",
+        "fuel",
+        "hood",
+        "relay",
+        "relay_device",
+        "start",
+        "switch",
+        "wire"
+      ]
+    ],
+    "прокладка впускного коллектора": [
+      1,
+      [
+        "drive",
+        "gasket",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "onmotor",
+        "seal"
+      ]
+    ],
+    "датчик детонации": [
+      1,
+      [
+        "drive",
+        "electric",
+        "hood",
+        "motor",
+        "onmotor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "датчик положения распредвала": [
+      1,
+      [
+        "drive",
+        "electric",
+        "energy",
+        "hood",
+        "motor",
+        "onmotor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "start",
+        "timing",
+        "wire"
+      ]
+    ],
+    "датчик положения дроссельной заслонки": [
+      1,
+      [
+        "drive",
+        "electric",
+        "hood",
+        "intake",
+        "intake_pressure",
+        "motor",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "прокладка выпускного коллектора": [
+      1,
+      [
+        "drive",
+        "exhaust",
+        "gasket",
+        "hood",
+        "motor",
+        "onmotor",
+        "seal"
+      ]
+    ],
+    "натяжитель цепи ГРМ": [
+      1,
+      [
+        "drive",
+        "hold",
+        "hood",
+        "motor",
+        "onmotor",
+        "timing"
+      ]
+    ],
+    "шкив коленвала": [
+      1,
+      [
+        "drive",
+        "gear",
+        "hood",
+        "motor",
+        "onmotor",
+        "rotate"
+      ]
+    ],
+    "радиаторная решётка": [
+      1,
+      [
+        "body",
+        "contains_fluid",
+        "cool",
+        "drive",
+        "exterior_trim",
+        "external",
+        "front"
+      ]
+    ],
+    "маслосливная пробка": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "filler",
+        "lube",
+        "motor",
+        "oil",
+        "seal",
+        "under"
+      ]
+    ],
+    "сальник коленвала": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "gasket",
+        "hood",
+        "insulate",
+        "lube",
+        "motor",
+        "oil",
+        "onmotor",
+        "rubber",
+        "seal"
+      ]
+    ],
+    "моторное масло": [
+      1,
+      [
+        "contains_fluid",
+        "drive",
+        "hood",
+        "liquid_itself",
+        "lube",
+        "motor",
+        "oil"
+      ]
+    ],
+    "охлаждающая жидкость": [
+      1,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "hood",
+        "liquid_itself"
+      ]
+    ],
+    "крышка радиатора": [
+      1,
+      [
+        "contains_fluid",
+        "cool",
+        "drive",
+        "filler",
+        "front",
+        "hood",
+        "seal",
+        "valve"
+      ]
+    ],
+    "датчик включения вентилятора": [
+      1,
+      [
+        "cool",
+        "drive",
+        "electric",
+        "front",
+        "hood",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "кожух вентилятора": [
+      1,
+      [
+        "cool",
+        "drive",
+        "front",
+        "hood"
+      ]
+    ],
+    "ремень кондиционера": [
+      1,
+      [
+        "ac",
+        "belt",
+        "climate",
+        "comfort",
+        "front",
+        "gear",
+        "hood",
+        "rotate",
+        "rubber",
+        "strap",
+        "tension"
+      ]
+    ],
+    "муфта компрессора кондиционера": [
+      1,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "electric",
+        "front",
+        "hood",
+        "rotate",
+        "wire"
+      ]
+    ],
+    "трубка кондиционера": [
+      1,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "fluid",
+        "fluidpart",
+        "front",
+        "hood",
+        "pipe"
+      ]
+    ],
+    "датчик давления кондиционера": [
+      1,
+      [
+        "ac",
+        "climate",
+        "comfort",
+        "electric",
+        "hood",
+        "read",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "wire"
+      ]
+    ],
+    "шланг отопителя": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "contains_fluid",
+        "fluid",
+        "fluidpart",
+        "heating",
+        "hood",
+        "pipe",
+        "rubber"
+      ]
+    ],
+    "мотор заслонки печки": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "electric",
+        "electricmotor",
+        "heating",
+        "motorized",
+        "wire"
+      ]
+    ],
+    "слив люка": [
+      1,
+      [
+        "ac_water",
+        "body",
+        "cabin",
+        "fluid",
+        "pipe",
+        "roof"
+      ]
+    ],
+    "бачок тормозной жидкости": [
+      1,
+      [
+        "contains_fluid",
+        "fluid",
+        "front",
+        "hood",
+        "running",
+        "stop",
+        "tank"
+      ]
+    ],
+    "тормозная жидкость": [
+      1,
+      [
+        "contains_fluid",
+        "hood",
+        "liquid_itself",
+        "running",
+        "stop"
+      ]
+    ],
+    "тормозной барабан": [
+      1,
+      [
+        "friction",
+        "rotate",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "колодки стояночного тормоза": [
+      1,
+      [
+        "brakehand",
+        "friction",
+        "hold",
+        "rear",
+        "running",
+        "stop",
+        "wheel"
+      ]
+    ],
+    "датчик износа колодок": [
+      1,
+      [
+        "alert",
+        "electric",
+        "read",
+        "running",
+        "sense",
+        "sensing_device",
+        "sensor",
+        "stop",
+        "wheel",
+        "wire"
+      ]
+    ],
+    "пыльник шаровой опоры": [
+      1,
+      [
+        "axle",
+        "chassis",
+        "insulate",
+        "rubber",
+        "running",
+        "seal",
+        "wheel"
+      ]
+    ],
+    "пыльник рулевой рейки": [
+      1,
+      [
+        "front",
+        "insulate",
+        "rubber",
+        "running",
+        "seal",
+        "steer",
+        "under"
+      ]
+    ],
+    "жидкость гидроусилителя": [
+      1,
+      [
+        "contains_fluid",
+        "front",
+        "hood",
+        "liquid_itself",
+        "running",
+        "steer"
+      ]
+    ],
+    "опора стойки": [
+      1,
+      [
+        "axle",
+        "chassis",
+        "chassis_damping",
+        "hold",
+        "running",
+        "support",
+        "wheel"
+      ]
+    ],
+    "гайка колеса": [
+      1,
+      [
+        "attach",
+        "external",
+        "hold",
+        "on_wheel",
+        "rotate",
+        "wheel"
+      ]
+    ],
+    "протектор шины": [
+      1,
+      [
+        "axle",
+        "external",
+        "on_wheel",
+        "rotate",
+        "rubber",
+        "running",
+        "surface",
+        "tire",
+        "wheel"
+      ]
+    ],
+    "колпак колеса": [
+      1,
+      [
+        "external",
+        "on_wheel",
+        "rotate",
+        "wheel"
+      ]
+    ],
+    "сальник коробки передач": [
+      1,
+      [
+        "contains_fluid",
+        "driveline",
+        "gasket",
+        "insulate",
+        "rubber",
+        "seal",
+        "shift",
+        "trans",
+        "under"
+      ]
+    ],
+    "подвесной подшипник кардана": [
+      1,
+      [
+        "bearingpart",
+        "driveline",
+        "hold",
+        "joint",
+        "rotate",
+        "trans",
+        "under"
+      ]
+    ],
+    "маховик": [
+      1,
+      [
+        "clutch",
+        "driveline",
+        "gear",
+        "hood",
+        "onmotor",
+        "rotate",
+        "rotor",
+        "trans"
+      ]
+    ],
+    "масло коробки передач": [
+      1,
+      [
+        "contains_fluid",
+        "driveline",
+        "liquid_itself",
+        "lube",
+        "shift",
+        "trans",
+        "under"
+      ]
+    ],
+    "задний стеклоочиститель": [
+      1,
+      [
+        "external",
+        "glass",
+        "glass_clean",
+        "move",
+        "outside",
+        "rear",
+        "rubber",
+        "visibility",
+        "wipe"
+      ]
+    ],
+    "мотор заднего дворника": [
+      1,
+      [
+        "electric",
+        "electricmotor",
+        "glass_clean",
+        "motorized",
+        "outside",
+        "rear",
+        "rotate",
+        "visibility",
+        "wipe",
+        "wire"
+      ]
+    ],
+    "форсунка заднего омывателя": [
+      1,
+      [
+        "contains_fluid",
+        "fluid",
+        "outside",
+        "pipe",
+        "rear",
+        "visibility",
+        "wash",
+        "washer_liquid"
+      ]
+    ],
+    "лампа заднего хода": [
+      1,
+      [
+        "electric",
+        "external",
+        "glow",
+        "illum_rear",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "rear",
+        "shine",
+        "signal",
+        "wire"
+      ]
+    ],
+    "лампа габаритного огня": [
+      1,
+      [
+        "electric",
+        "external",
+        "glow",
+        "lamp",
+        "light",
+        "optics",
+        "outside",
+        "shine",
+        "signal",
+        "wire"
+      ]
+    ],
+    "выключатель заднего хода": [
+      1,
+      [
+        "controller",
+        "driveline",
+        "electric",
+        "glow",
+        "light",
+        "lighting_switch",
+        "outside",
+        "switch",
+        "trans",
+        "under",
+        "wire"
+      ]
+    ],
+    "реле фар": [
+      1,
+      [
+        "electric",
+        "glow",
+        "headlight",
+        "hood",
+        "light",
+        "lighting_switch",
+        "optics",
+        "outside",
+        "relay",
+        "relay_device",
+        "switch",
+        "wire"
+      ]
+    ],
+    "блок предохранителей": [
+      1,
+      [
+        "cabin",
+        "electric",
+        "energy",
+        "fuses",
+        "power",
+        "under_voltage",
+        "wire"
+      ]
+    ],
+    "предохранитель прикуривателя": [
+      1,
+      [
+        "auto_power",
+        "cabin",
+        "electric",
+        "energy",
+        "fuses",
+        "power",
+        "under_voltage",
+        "wire"
+      ]
+    ],
+    "предохранитель печки": [
+      1,
+      [
+        "air_path",
+        "cabin",
+        "climate",
+        "comfort",
+        "electric",
+        "fuses",
+        "under_voltage",
+        "vent",
+        "wire"
+      ]
+    ],
+    "предохранитель стеклоподъёмника": [
+      1,
+      [
+        "cabin",
+        "door_object",
+        "electric",
+        "fuses",
+        "inside_a_door",
+        "outside",
+        "under_voltage",
+        "window",
+        "wire"
+      ]
+    ],
+    "жгут проводов двери": [
+      1,
+      [
+        "door",
+        "door_object",
+        "doors",
+        "electric",
+        "inside_a_door",
+        "wire"
+      ]
+    ],
+    "брелок сигнализации": [
+      1,
+      [
+        "access",
+        "central_locking",
+        "control",
+        "driverinput",
+        "electric",
+        "key",
+        "lock",
+        "vehicle_key"
+      ]
+    ],
+    "антенна": [
+      1,
+      [
+        "audio",
+        "comfort",
+        "electric",
+        "external",
+        "roof",
+        "wire"
+      ]
+    ],
+    "рычаг дворников": [
+      1,
+      [
+        "cabin",
+        "control",
+        "controller",
+        "driver",
+        "driverinput",
+        "electric",
+        "glass_clean",
+        "switch",
+        "wipe",
+        "wire"
+      ]
+    ],
+    "кнопка звукового сигнала": [
+      1,
+      [
+        "cabin",
+        "control",
+        "controller",
+        "driver",
+        "driverinput",
+        "electric",
+        "sound",
+        "switch",
+        "wire"
+      ]
+    ],
+    "механизм складывания зеркала": [
+      1,
+      [
+        "door",
+        "doors",
+        "external",
+        "mirror",
+        "move",
+        "outside"
+      ]
+    ],
+    "уплотнитель лобового стекла": [
+      1,
+      [
+        "body",
+        "external",
+        "front",
+        "gasket",
+        "glass",
+        "insulate",
+        "outside",
+        "rubber",
+        "seal",
+        "sealglass",
+        "visibility"
+      ]
+    ],
+    "дверной уплотнитель стекла": [
+      1,
+      [
+        "body",
+        "door",
+        "door_object",
+        "doors",
+        "gasket",
+        "glass",
+        "insulate",
+        "rubber",
+        "seal",
+        "sealglass"
+      ]
+    ],
+    "петля капота": [
+      1,
+      [
+        "body",
+        "front",
+        "hold",
+        "hood",
+        "joint",
+        "lock_part",
+        "mechanism",
+        "move"
+      ]
+    ],
+    "замок лючка бензобака": [
+      1,
+      [
+        "body",
+        "drive",
+        "fuel",
+        "lock",
+        "locks",
+        "rear"
+      ]
+    ],
+    "привод багажника": [
+      1,
+      [
+        "access",
+        "boot",
+        "doors",
+        "electric",
+        "mechanism",
+        "motorized",
+        "rear",
+        "wire"
+      ]
+    ],
+    "кнопка открытия багажника": [
+      1,
+      [
+        "access",
+        "boot",
+        "control",
+        "controller",
+        "doors",
+        "driverinput",
+        "electric",
+        "rear",
+        "switch",
+        "wire"
+      ]
+    ],
+    "личинка замка багажника": [
+      1,
+      [
+        "access",
+        "boot",
+        "doors",
+        "lock",
+        "rear",
+        "vehicle_key"
+      ]
+    ]
+  },
+  "features": {
+    "hood": [
+      "место",
+      "под капотом"
+    ],
+    "cabin": [
+      "место",
+      "в салоне"
+    ],
+    "wheel": [
+      "место",
+      "возле колеса"
+    ],
+    "under": [
+      "место",
+      "под днищем"
+    ],
+    "rear": [
+      "место",
+      "в задней части машины"
+    ],
+    "onmotor": [
+      "место",
+      "на двигателе"
+    ],
+    "door": [
+      "место",
+      "на двери"
+    ],
+    "dash": [
+      "место",
+      "на приборной панели"
+    ],
+    "glass": [
+      "место",
+      "на стекле"
+    ],
+    "external": [
+      "место",
+      "снаружи автомобиля"
+    ],
+    "driver": [
+      "место",
+      "рядом с водителем"
+    ],
+    "front": [
+      "место",
+      "в передней части автомобиля"
+    ],
+    "roof": [
+      "место",
+      "на крыше"
+    ],
+    "wire": [
+      "функция",
+      "подключаться к проводам"
+    ],
+    "rotate": [
+      "функция",
+      "вращаться"
+    ],
+    "pump": [
+      "функция",
+      "перекачивать жидкость"
+    ],
+    "sensor": [
+      "функция",
+      "измерять параметры"
+    ],
+    "hold": [
+      "функция",
+      "фиксировать детали"
+    ],
+    "rubber": [
+      "функция",
+      "состоять в основном из резины"
+    ],
+    "gear": [
+      "функция",
+      "передавать вращение"
+    ],
+    "filter": [
+      "функция",
+      "фильтровать"
+    ],
+    "valve": [
+      "функция",
+      "регулировать поток"
+    ],
+    "tank": [
+      "функция",
+      "хранить жидкость"
+    ],
+    "heat": [
+      "функция",
+      "нагревать"
+    ],
+    "shine": [
+      "функция",
+      "излучать свет"
+    ],
+    "switch": [
+      "функция",
+      "включать электрическую цепь"
+    ],
+    "seal": [
+      "функция",
+      "обеспечивать герметичность"
+    ],
+    "move": [
+      "функция",
+      "двигаться при работе"
+    ],
+    "sound": [
+      "функция",
+      "издавать звук"
+    ],
+    "store": [
+      "функция",
+      "накапливать энергию"
+    ],
+    "show": [
+      "функция",
+      "отображать информацию"
+    ],
+    "pipe": [
+      "функция",
+      "пропускать жидкость"
+    ],
+    "belt": [
+      "функция",
+      "иметь форму ремня"
+    ],
+    "press": [
+      "функция",
+      "нажиматься ногой"
+    ],
+    "support": [
+      "функция",
+      "гасить колебания"
+    ],
+    "attach": [
+      "функция",
+      "соединять детали"
+    ],
+    "air": [
+      "функция",
+      "пропускать воздух"
+    ],
+    "key": [
+      "функция",
+      "помещаться в кармане"
+    ],
+    "fan": [
+      "функция",
+      "создавать поток воздуха"
+    ],
+    "cooler": [
+      "функция",
+      "отводить тепло"
+    ],
+    "motorized": [
+      "функция",
+      "иметь электромотор"
+    ],
+    "electric": [
+      "связь",
+      "электрооборудованием"
+    ],
+    "power": [
+      "связь",
+      "электропитанием автомобиля"
+    ],
+    "start": [
+      "связь",
+      "запуском двигателя"
+    ],
+    "motor": [
+      "связь",
+      "работой двигателя"
+    ],
+    "fuel": [
+      "связь",
+      "подачей топлива"
+    ],
+    "intake": [
+      "связь",
+      "впуском воздуха в двигатель"
+    ],
+    "oil": [
+      "связь",
+      "смазкой двигателя"
+    ],
+    "spark": [
+      "связь",
+      "искрообразованием"
+    ],
+    "timing": [
+      "связь",
+      "газораспределением"
+    ],
+    "cool": [
+      "связь",
+      "охлаждением двигателя"
+    ],
+    "exhaust": [
+      "связь",
+      "выпуском отработанных газов"
+    ],
+    "climate": [
+      "связь",
+      "климатом в салоне"
+    ],
+    "heating": [
+      "связь",
+      "отоплением салона"
+    ],
+    "ac": [
+      "связь",
+      "кондиционером"
+    ],
+    "vent": [
+      "связь",
+      "обдувом салона"
+    ],
+    "stop": [
+      "связь",
+      "торможением"
+    ],
+    "chassis": [
+      "связь",
+      "подвеской"
+    ],
+    "steer": [
+      "связь",
+      "рулевым управлением"
+    ],
+    "trans": [
+      "связь",
+      "передачей крутящего момента"
+    ],
+    "shift": [
+      "связь",
+      "переключением передач"
+    ],
+    "clutch": [
+      "связь",
+      "сцеплением"
+    ],
+    "tire": [
+      "связь",
+      "шинами"
+    ],
+    "light": [
+      "связь",
+      "освещением"
+    ],
+    "signal": [
+      "связь",
+      "световыми сигналами"
+    ],
+    "headlight": [
+      "связь",
+      "фарами"
+    ],
+    "high": [
+      "связь",
+      "дальним светом"
+    ],
+    "turn": [
+      "связь",
+      "поворотниками"
+    ],
+    "visibility": [
+      "связь",
+      "обзором из автомобиля"
+    ],
+    "wash": [
+      "связь",
+      "омывателем стёкол"
+    ],
+    "wipe": [
+      "связь",
+      "стеклоочистителями"
+    ],
+    "access": [
+      "связь",
+      "доступом в машину"
+    ],
+    "lock": [
+      "связь",
+      "запиранием машины"
+    ],
+    "window": [
+      "связь",
+      "подъёмом бокового стекла"
+    ],
+    "audio": [
+      "связь",
+      "аудиосистемой"
+    ],
+    "mirror": [
+      "связь",
+      "зеркалами"
+    ],
+    "body": [
+      "связь",
+      "кузовом"
+    ],
+    "seat": [
+      "связь",
+      "сиденьями"
+    ],
+    "boot": [
+      "связь",
+      "багажником"
+    ],
+    "alert": [
+      "связь",
+      "предупреждением водителя"
+    ],
+    "travel": [
+      "связь",
+      "показом скорости"
+    ],
+    "parking": [
+      "связь",
+      "парковкой"
+    ],
+    "control": [
+      "связь",
+      "ручным управлением устройством"
+    ],
+    "safety": [
+      "связь",
+      "защитой пассажиров"
+    ],
+    "drive": [
+      "связь",
+      "двигателем или его системами"
+    ],
+    "running": [
+      "связь",
+      "ходовой частью, рулём или тормозами"
+    ],
+    "comfort": [
+      "связь",
+      "климатом или обустройством салона"
+    ],
+    "outside": [
+      "связь",
+      "стёклами, зеркалами или наружным светом"
+    ],
+    "doors": [
+      "связь",
+      "дверями или крышками кузова"
+    ],
+    "axle": [
+      "связь",
+      "колёсами или подвеской"
+    ],
+    "fluid": [
+      "связь",
+      "подачей или хранением жидкости"
+    ],
+    "energy": [
+      "связь",
+      "пуском или питанием электрооборудования"
+    ],
+    "glow": [
+      "связь",
+      "освещением или световыми сигналами"
+    ],
+    "driveline": [
+      "связь",
+      "трансмиссией"
+    ],
+    "read": [
+      "связь",
+      "измерением или отображением параметров"
+    ],
+    "fuses": [
+      "функция",
+      "защищать цепь от перегрузки"
+    ],
+    "lamp": [
+      "функция",
+      "служить источником света"
+    ],
+    "controller": [
+      "функция",
+      "передавать сигнал при нажатии"
+    ],
+    "illum_rear": [
+      "связь",
+      "задними световыми приборами"
+    ],
+    "insulate": [
+      "функция",
+      "защищать узел от пыли и воды"
+    ],
+    "tension": [
+      "функция",
+      "работать на растяжение"
+    ],
+    "window_pane": [
+      "функция",
+      "защищать салон и пропускать свет"
+    ],
+    "lube": [
+      "связь",
+      "моторным маслом"
+    ],
+    "fluidpart": [
+      "функция",
+      "соединять участки трубопровода"
+    ],
+    "locks": [
+      "функция",
+      "удерживать что-либо закрытым"
+    ],
+    "balance": [
+      "функция",
+      "обеспечивать равномерное вращение колеса"
+    ],
+    "sense": [
+      "функция",
+      "отправлять данные о состоянии автомобиля"
+    ],
+    "bearingpart": [
+      "функция",
+      "помогать валу или колесу вращаться"
+    ],
+    "cool_air": [
+      "функция",
+      "охлаждать воздух"
+    ],
+    "washer_liquid": [
+      "связь",
+      "омывающей жидкостью"
+    ],
+    "glass_clean": [
+      "связь",
+      "движением дворников"
+    ],
+    "mechanism": [
+      "функция",
+      "обеспечивать движение двери или крышки"
+    ],
+    "vehicle_key": [
+      "связь",
+      "ключом от автомобиля"
+    ],
+    "liquid_itself": [
+      "функция",
+      "быть рабочей жидкостью"
+    ],
+    "electricity": [
+      "функция",
+      "вырабатывать или запасать электричество"
+    ],
+    "ac_water": [
+      "функция",
+      "отводить воду"
+    ],
+    "surface": [
+      "функция",
+      "непосредственно контактировать с дорогой"
+    ],
+    "blower": [
+      "функция",
+      "создавать поток воздуха в салоне"
+    ],
+    "panel": [
+      "связь",
+      "показаниями на приборной панели"
+    ],
+    "auto_power": [
+      "связь",
+      "бортовой розеткой"
+    ],
+    "relay": [
+      "функция",
+      "замыкать цепь по управляющему сигналу"
+    ],
+    "electricmotor": [
+      "функция",
+      "преобразовывать электричество во вращение"
+    ],
+    "chassis_damping": [
+      "функция",
+      "смягчать удары от неровностей"
+    ],
+    "air_path": [
+      "связь",
+      "подачей воздуха в салон"
+    ],
+    "sealglass": [
+      "связь",
+      "самим стеклом автомобиля"
+    ],
+    "friction": [
+      "функция",
+      "передавать усилие за счёт трения"
+    ],
+    "sensing_device": [
+      "функция",
+      "выполнять роль датчика"
+    ],
+    "relay_device": [
+      "функция",
+      "работать как реле"
+    ],
+    "inside_a_door": [
+      "место",
+      "внутри двери"
+    ],
+    "door_object": [
+      "связь",
+      "боковой дверью"
+    ],
+    "optics": [
+      "связь",
+      "наружным освещением"
+    ],
+    "forward_light": [
+      "функция",
+      "освещать дорогу впереди"
+    ],
+    "lighting_switch": [
+      "связь",
+      "управлением светом"
+    ],
+    "cable": [
+      "функция",
+      "передавать усилие через трос"
+    ],
+    "joint": [
+      "функция",
+      "позволять деталям поворачиваться относительно друг друга"
+    ],
+    "gasket": [
+      "функция",
+      "уплотнять стык двух деталей"
+    ],
+    "loadbearing": [
+      "функция",
+      "нести вес автомобиля"
+    ],
+    "reservoir": [
+      "функция",
+      "находиться в баке"
+    ],
+    "filler": [
+      "функция",
+      "закрывать горловину"
+    ],
+    "strap": [
+      "функция",
+      "выполнять роль ремня"
+    ],
+    "driverinput": [
+      "функция",
+      "нажиматься рукой"
+    ],
+    "lock_part": [
+      "связь",
+      "закрыванием капота"
+    ],
+    "on_wheel": [
+      "место",
+      "на самом колесе"
+    ],
+    "contains_fluid": [
+      "функция",
+      "контактировать с технической жидкостью"
+    ],
+    "under_voltage": [
+      "функция",
+      "защищать электропроводку"
+    ],
+    "rotor": [
+      "функция",
+      "передавать крутящий момент от двигателя"
+    ],
+    "intake_pressure": [
+      "связь",
+      "подачей воздуха в двигатель"
+    ],
+    "central_locking": [
+      "связь",
+      "центральным замком"
+    ],
+    "brakehand": [
+      "связь",
+      "стояночным тормозом"
+    ],
+    "exterior_trim": [
+      "связь",
+      "наружной отделкой кузова"
+    ]
+  },
+  "prior": {
+    "аккумулятор": [
+      "flat",
+      "loss",
+      "wear",
+      "short"
+    ],
+    "клеммы аккумулятора": [
+      "loose",
+      "oxide",
+      "dirt",
+      "contact",
+      "break_"
+    ],
+    "генератор": [
+      "charge",
+      "wearbrush",
+      "bearing",
+      "short"
+    ],
+    "ремень генератора": [
+      "open",
+      "slip",
+      "wear",
+      "crack"
+    ],
+    "регулятор напряжения": [
+      "wrong",
+      "burn",
+      "contact",
+      "fail"
+    ],
+    "стартер": [
+      "jam",
+      "wearbrush",
+      "contact",
+      "burn",
+      "fail"
+    ],
+    "втягивающее реле": [
+      "stick",
+      "burn",
+      "contact",
+      "open"
+    ],
+    "щётки стартера": [
+      "wear",
+      "jam",
+      "contact"
+    ],
+    "замок зажигания": [
+      "jam",
+      "wear",
+      "burn",
+      "contact"
+    ],
+    "иммобилайзер": [
+      "block",
+      "off",
+      "power"
+    ],
+    "батарейка брелока": [
+      "flat",
+      "contact",
+      "oxide"
+    ],
+    "предохранитель": [
+      "burn",
+      "contact",
+      "melt"
+    ],
+    "катушка зажигания": [
+      "short",
+      "crack",
+      "spark",
+      "fail"
+    ],
+    "свечи зажигания": [
+      "wear",
+      "dirt",
+      "gap",
+      "spark"
+    ],
+    "высоковольтные провода": [
+      "open",
+      "contact",
+      "oxide",
+      "short"
+    ],
+    "датчик положения коленвала": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "топливный насос": [
+      "jam",
+      "wear",
+      "power",
+      "fail"
+    ],
+    "топливный бак": [
+      "empty",
+      "leak",
+      "rust",
+      "burst"
+    ],
+    "крышка бензобака": [
+      "seal",
+      "crack",
+      "jam"
+    ],
+    "топливный фильтр": [
+      "clog",
+      "dirt",
+      "tear",
+      "leak"
+    ],
+    "топливная форсунка": [
+      "clog",
+      "leak",
+      "jam"
+    ],
+    "воздушный фильтр двигателя": [
+      "clog",
+      "dirt",
+      "tear"
+    ],
+    "дроссельная заслонка": [
+      "dirt",
+      "jam",
+      "wear",
+      "no_air"
+    ],
+    "впускной коллектор": [
+      "crack",
+      "no_air",
+      "seal",
+      "clog"
+    ],
+    "датчик расхода воздуха": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "турбокомпрессор": [
+      "wear",
+      "leak",
+      "jam"
+    ],
+    "ремень ГРМ": [
+      "open",
+      "skip",
+      "wear"
+    ],
+    "цепь ГРМ": [
+      "stretch",
+      "open",
+      "skip",
+      "wear"
+    ],
+    "натяжной ролик": [
+      "jam",
+      "wear",
+      "play"
+    ],
+    "опора двигателя": [
+      "wear",
+      "tear",
+      "play",
+      "break_"
+    ],
+    "масляный фильтр": [
+      "clog",
+      "tear",
+      "seal",
+      "leak"
+    ],
+    "масляный насос": [
+      "wear",
+      "jam",
+      "drop",
+      "fail"
+    ],
+    "датчик давления масла": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "прокладка клапанной крышки": [
+      "wear",
+      "tear",
+      "seal",
+      "leak"
+    ],
+    "масляный поддон": [
+      "burst",
+      "crack",
+      "deform",
+      "leak"
+    ],
+    "поршневые кольца": [
+      "wear",
+      "stick",
+      "break_"
+    ],
+    "прокладка головки блока": [
+      "burnthrough",
+      "tear",
+      "seal",
+      "leak"
+    ],
+    "радиатор двигателя": [
+      "clog",
+      "crack",
+      "burst",
+      "leak"
+    ],
+    "термостат": [
+      "stuck_closed",
+      "stuck_open",
+      "jam"
+    ],
+    "вентилятор радиатора": [
+      "jam",
+      "burn",
+      "power",
+      "fail"
+    ],
+    "помпа охлаждения": [
+      "leak",
+      "bearing",
+      "jam",
+      "wear"
+    ],
+    "патрубок охлаждения": [
+      "crack",
+      "detach",
+      "tear",
+      "leak"
+    ],
+    "расширительный бачок": [
+      "crack",
+      "leak",
+      "level"
+    ],
+    "крышка расширительного бачка": [
+      "jam",
+      "seal",
+      "crack"
+    ],
+    "датчик температуры двигателя": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "глушитель": [
+      "burnthrough",
+      "rust",
+      "detach",
+      "burst"
+    ],
+    "катализатор": [
+      "clog",
+      "melt",
+      "break"
+    ],
+    "выпускной коллектор": [
+      "crack",
+      "burnthrough",
+      "seal"
+    ],
+    "кислородный датчик": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "компрессор кондиционера": [
+      "jam",
+      "wear",
+      "leak",
+      "fail"
+    ],
+    "контур хладагента": [
+      "level",
+      "seal",
+      "leak"
+    ],
+    "конденсатор кондиционера": [
+      "clog",
+      "burst",
+      "leak"
+    ],
+    "испаритель кондиционера": [
+      "dirt",
+      "clog",
+      "icing",
+      "leak"
+    ],
+    "дренаж кондиционера": [
+      "clog",
+      "detach"
+    ],
+    "салонный фильтр": [
+      "clog",
+      "dirt",
+      "tear"
+    ],
+    "радиатор печки": [
+      "clog",
+      "crack",
+      "leak"
+    ],
+    "вентилятор печки": [
+      "jam",
+      "foreign",
+      "bearing",
+      "power",
+      "fail"
+    ],
+    "резистор вентилятора печки": [
+      "burn",
+      "open",
+      "contact",
+      "fail"
+    ],
+    "заслонка отопителя": [
+      "jam",
+      "break_",
+      "wear"
+    ],
+    "датчик температуры салона": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "насос омывателя": [
+      "jam",
+      "burn",
+      "power",
+      "fail"
+    ],
+    "форсунка омывателя": [
+      "clog",
+      "icing",
+      "crack"
+    ],
+    "бачок омывателя": [
+      "level",
+      "cold",
+      "crack",
+      "leak"
+    ],
+    "щётки стеклоочистителя": [
+      "wear",
+      "tear",
+      "icing",
+      "detach"
+    ],
+    "трапеция дворников": [
+      "jam",
+      "break_",
+      "play"
+    ],
+    "мотор стеклоочистителя": [
+      "burn",
+      "jam",
+      "power",
+      "fail"
+    ],
+    "датчик дождя": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "обогрев заднего стекла": [
+      "open",
+      "contact",
+      "burn"
+    ],
+    "лобовое стекло": [
+      "crack",
+      "chip",
+      "seal"
+    ],
+    "наружное зеркало": [
+      "crack",
+      "break_",
+      "loose"
+    ],
+    "салонное зеркало": [
+      "loose",
+      "detach",
+      "crack"
+    ],
+    "электропривод зеркала": [
+      "jam",
+      "burn",
+      "power",
+      "fail"
+    ],
+    "лампа ближнего света": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "лампа дальнего света": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "корпус фары": [
+      "crack",
+      "seal",
+      "rain",
+      "water"
+    ],
+    "корректор фар": [
+      "align",
+      "jam",
+      "fail"
+    ],
+    "предохранитель фар": [
+      "burn",
+      "open",
+      "contact"
+    ],
+    "переключатель света": [
+      "stick",
+      "contact",
+      "break_",
+      "short"
+    ],
+    "задний фонарь": [
+      "burn",
+      "contact",
+      "crack",
+      "water"
+    ],
+    "лампа указателя поворота": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "подрулевой переключатель": [
+      "stick",
+      "contact",
+      "break_",
+      "short"
+    ],
+    "лампа стоп-сигнала": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "выключатель стоп-сигналов": [
+      "stick",
+      "contact",
+      "break_",
+      "short"
+    ],
+    "лампа подсветки номера": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "плафон салона": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "спидометр": [
+      "wrong",
+      "power",
+      "contact",
+      "fail"
+    ],
+    "указатель уровня топлива": [
+      "wrong",
+      "jam",
+      "contact",
+      "fail"
+    ],
+    "указатель температуры": [
+      "wrong",
+      "contact",
+      "fail"
+    ],
+    "подсветка приборной панели": [
+      "burn",
+      "open",
+      "contact"
+    ],
+    "датчик парковки": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "камера заднего вида": [
+      "dirt",
+      "water",
+      "power",
+      "fail"
+    ],
+    "звуковой сигнал": [
+      "contact",
+      "power",
+      "short",
+      "fail"
+    ],
+    "динамик": [
+      "contact",
+      "power",
+      "short",
+      "fail"
+    ],
+    "магнитола": [
+      "freeze",
+      "off",
+      "power",
+      "fail"
+    ],
+    "розетка прикуривателя": [
+      "contact",
+      "burn",
+      "melt"
+    ],
+    "обогрев сиденья": [
+      "open",
+      "burn",
+      "contact"
+    ],
+    "механизм регулировки сиденья": [
+      "jam",
+      "break_",
+      "wear"
+    ],
+    "ремень безопасности": [
+      "jam",
+      "tear",
+      "wear"
+    ],
+    "подушка безопасности": [
+      "contact",
+      "off",
+      "fail"
+    ],
+    "дверной замок": [
+      "jam",
+      "icing",
+      "wear",
+      "break_"
+    ],
+    "актуатор замка": [
+      "jam",
+      "burn",
+      "power",
+      "fail"
+    ],
+    "внутренняя ручка двери": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "петля двери": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "уплотнитель двери": [
+      "wear",
+      "tear",
+      "detach",
+      "seal"
+    ],
+    "концевик двери": [
+      "stick",
+      "contact",
+      "oxide",
+      "fail"
+    ],
+    "мотор стеклоподъёмника": [
+      "jam",
+      "wearbrush",
+      "burn",
+      "power",
+      "fail"
+    ],
+    "механизм стеклоподъёмника": [
+      "jam",
+      "open",
+      "break_",
+      "wear"
+    ],
+    "кнопка стеклоподъёмника": [
+      "stick",
+      "contact",
+      "break_",
+      "short"
+    ],
+    "замок багажника": [
+      "jam",
+      "icing",
+      "break_",
+      "wear"
+    ],
+    "упор крышки багажника": [
+      "weak",
+      "leak",
+      "detach"
+    ],
+    "уплотнитель багажника": [
+      "wear",
+      "tear",
+      "seal",
+      "detach"
+    ],
+    "шина": [
+      "hole",
+      "wear",
+      "bulge",
+      "tear",
+      "air"
+    ],
+    "вентиль шины": [
+      "crack",
+      "air",
+      "seal"
+    ],
+    "диск колеса": [
+      "deform",
+      "crack",
+      "warp"
+    ],
+    "балансировка колеса": [
+      "disbalance"
+    ],
+    "ступичный подшипник": [
+      "wear",
+      "play",
+      "jam",
+      "lack"
+    ],
+    "датчик давления в шине": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "углы установки колёс": [
+      "align"
+    ],
+    "тормозные колодки": [
+      "wear",
+      "dirt",
+      "break"
+    ],
+    "тормозной диск": [
+      "wear",
+      "deform",
+      "crack"
+    ],
+    "суппорт": [
+      "jam",
+      "wear",
+      "leak"
+    ],
+    "тормозной шланг": [
+      "crack",
+      "tear",
+      "leak"
+    ],
+    "датчик ABS": [
+      "wrong",
+      "dirt",
+      "contact",
+      "fail"
+    ],
+    "главный тормозной цилиндр": [
+      "leak",
+      "jam",
+      "wear"
+    ],
+    "вакуумный усилитель тормозов": [
+      "seal",
+      "fail"
+    ],
+    "стояночный тормоз": [
+      "stretch",
+      "jam",
+      "wear",
+      "loose"
+    ],
+    "педаль тормоза": [
+      "jam",
+      "play",
+      "loose"
+    ],
+    "амортизатор": [
+      "wear",
+      "leak",
+      "weak"
+    ],
+    "пружина подвески": [
+      "break_",
+      "buckle",
+      "deform"
+    ],
+    "шаровая опора": [
+      "play",
+      "wear",
+      "break_"
+    ],
+    "стойка стабилизатора": [
+      "wear",
+      "play",
+      "loose",
+      "break_"
+    ],
+    "сайлентблок": [
+      "wear",
+      "tear",
+      "play",
+      "break_"
+    ],
+    "рулевой наконечник": [
+      "play",
+      "wear",
+      "break_"
+    ],
+    "рулевая рейка": [
+      "play",
+      "leak",
+      "wear",
+      "jam"
+    ],
+    "усилитель руля": [
+      "leak",
+      "power",
+      "fail"
+    ],
+    "насос гидроусилителя": [
+      "bearing",
+      "wear",
+      "leak",
+      "jam"
+    ],
+    "рулевое колесо": [
+      "wear",
+      "break_",
+      "loose"
+    ],
+    "наружный ШРУС": [
+      "wear",
+      "play",
+      "lack"
+    ],
+    "приводной вал": [
+      "wear",
+      "play",
+      "deform",
+      "lack"
+    ],
+    "карданный вал": [
+      "wear",
+      "play",
+      "deform",
+      "lack"
+    ],
+    "диск сцепления": [
+      "wear",
+      "slip",
+      "heat"
+    ],
+    "выжимной подшипник": [
+      "wear",
+      "jam",
+      "play"
+    ],
+    "гидропривод сцепления": [
+      "leak",
+      "jam",
+      "wear"
+    ],
+    "педаль сцепления": [
+      "jam",
+      "play",
+      "loose"
+    ],
+    "синхронизатор КПП": [
+      "wear",
+      "break_"
+    ],
+    "механизм выбора передач": [
+      "jam",
+      "play",
+      "wear",
+      "break_"
+    ],
+    "рычаг переключения передач": [
+      "wear",
+      "play",
+      "break_",
+      "loose"
+    ],
+    "автоматическая коробка передач": [
+      "slip",
+      "wear",
+      "leak",
+      "heat"
+    ],
+    "провод массы": [
+      "open",
+      "contact",
+      "oxide",
+      "short"
+    ],
+    "реле стартера": [
+      "stick",
+      "burn",
+      "contact",
+      "open"
+    ],
+    "топливная магистраль": [
+      "crack",
+      "leak",
+      "detach",
+      "clog",
+      "tear"
+    ],
+    "впускной патрубок": [
+      "crack",
+      "detach",
+      "no_air"
+    ],
+    "интеркулер": [
+      "leak",
+      "clog",
+      "crack",
+      "burst"
+    ],
+    "свечи накаливания": [
+      "burn",
+      "open",
+      "contact"
+    ],
+    "клапан вентиляции картера": [
+      "jam",
+      "dirt",
+      "wear",
+      "leak"
+    ],
+    "маслосъёмные колпачки": [
+      "wear",
+      "seal",
+      "leak"
+    ],
+    "приводной ремень": [
+      "open",
+      "slip",
+      "wear",
+      "crack"
+    ],
+    "топливный фильтр в баке": [
+      "clog",
+      "dirt",
+      "tear",
+      "leak"
+    ],
+    "выхлопная труба": [
+      "burnthrough",
+      "rust",
+      "detach"
+    ],
+    "резонатор": [
+      "burnthrough",
+      "rust",
+      "detach"
+    ],
+    "гофра глушителя": [
+      "burnthrough",
+      "tear",
+      "rust"
+    ],
+    "шланг омывателя": [
+      "detach",
+      "crack",
+      "cold",
+      "leak"
+    ],
+    "реле стеклоочистителя": [
+      "stick",
+      "burn",
+      "contact",
+      "open"
+    ],
+    "кран печки": [
+      "jam",
+      "leak"
+    ],
+    "трос отопителя": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "заднее стекло": [
+      "crack",
+      "chip",
+      "break",
+      "loose"
+    ],
+    "боковое стекло": [
+      "crack",
+      "chip",
+      "break",
+      "loose"
+    ],
+    "рассеиватель фары": [
+      "fog",
+      "crack",
+      "chip"
+    ],
+    "противотуманная фара": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "реле поворотников": [
+      "stick",
+      "burn",
+      "contact",
+      "open"
+    ],
+    "светодиодная лента ходовых огней": [
+      "burn",
+      "contact",
+      "water",
+      "fade"
+    ],
+    "парктроник": [
+      "dirt",
+      "off",
+      "contact",
+      "fail"
+    ],
+    "экран мультимедиа": [
+      "crack",
+      "freeze",
+      "fade",
+      "power"
+    ],
+    "динамик сигнализации": [
+      "contact",
+      "power",
+      "short",
+      "fail"
+    ],
+    "регулятор обдува": [
+      "contact",
+      "off",
+      "jam"
+    ],
+    "защёлка бардачка": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "крепление сиденья": [
+      "loose",
+      "break_",
+      "rust"
+    ],
+    "застёжка ремня безопасности": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "блок центрального замка": [
+      "freeze",
+      "power",
+      "off",
+      "contact"
+    ],
+    "наружная ручка двери": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "трос стеклоподъёмника": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "ограничитель двери": [
+      "break_",
+      "loose",
+      "jam",
+      "wear"
+    ],
+    "личинка замка двери": [
+      "jam",
+      "icing",
+      "wear",
+      "break_"
+    ],
+    "замок капота": [
+      "jam",
+      "icing",
+      "wear",
+      "break_"
+    ],
+    "упор капота": [
+      "weak",
+      "leak",
+      "detach"
+    ],
+    "трос капота": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "бампер": [
+      "crack",
+      "deform",
+      "loose"
+    ],
+    "крыло": [
+      "deform",
+      "rust",
+      "crack",
+      "loose"
+    ],
+    "подкрылок": [
+      "loose",
+      "break_",
+      "detach"
+    ],
+    "крепёж колеса": [
+      "loose",
+      "break_",
+      "rust"
+    ],
+    "ступица": [
+      "wear",
+      "play",
+      "break_",
+      "loose"
+    ],
+    "трос стояночного тормоза": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "тормозная трубка": [
+      "crack",
+      "leak",
+      "detach",
+      "clog",
+      "tear"
+    ],
+    "направляющие суппорта": [
+      "jam",
+      "wear",
+      "leak"
+    ],
+    "опорный подшипник стойки": [
+      "wear",
+      "jam",
+      "play"
+    ],
+    "втулка стабилизатора": [
+      "wear",
+      "tear",
+      "play",
+      "break_"
+    ],
+    "рычаг подвески": [
+      "wear",
+      "play",
+      "break_",
+      "loose"
+    ],
+    "рулевая тяга": [
+      "wear",
+      "play",
+      "break_",
+      "loose"
+    ],
+    "пыльник ШРУСа": [
+      "tear",
+      "crack",
+      "detach"
+    ],
+    "рабочий цилиндр сцепления": [
+      "leak",
+      "jam",
+      "wear"
+    ],
+    "трос сцепления": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "трос выбора передач": [
+      "open",
+      "stretch",
+      "jam",
+      "detach"
+    ],
+    "опора коробки передач": [
+      "wear",
+      "tear",
+      "play",
+      "break_"
+    ],
+    "датчик уровня топлива": [
+      "jam",
+      "wrong",
+      "contact"
+    ],
+    "реле топливного насоса": [
+      "burn",
+      "contact",
+      "stick"
+    ],
+    "прокладка впускного коллектора": [
+      "tear",
+      "wear",
+      "no_air"
+    ],
+    "датчик детонации": [
+      "wrong",
+      "contact",
+      "fail"
+    ],
+    "датчик положения распредвала": [
+      "wrong",
+      "contact",
+      "fail"
+    ],
+    "датчик положения дроссельной заслонки": [
+      "wrong",
+      "wear",
+      "contact"
+    ],
+    "прокладка выпускного коллектора": [
+      "burnthrough",
+      "tear",
+      "seal"
+    ],
+    "натяжитель цепи ГРМ": [
+      "wear",
+      "jam",
+      "break_"
+    ],
+    "шкив коленвала": [
+      "wear",
+      "loose",
+      "deform"
+    ],
+    "радиаторная решётка": [
+      "clog",
+      "break_",
+      "loose"
+    ],
+    "маслосливная пробка": [
+      "loose",
+      "wear",
+      "leak"
+    ],
+    "сальник коленвала": [
+      "wear",
+      "tear",
+      "leak"
+    ],
+    "моторное масло": [
+      "low",
+      "dirt"
+    ],
+    "охлаждающая жидкость": [
+      "level",
+      "cold",
+      "dirt"
+    ],
+    "крышка радиатора": [
+      "seal",
+      "jam",
+      "crack"
+    ],
+    "датчик включения вентилятора": [
+      "wrong",
+      "contact",
+      "fail"
+    ],
+    "кожух вентилятора": [
+      "loose",
+      "crack"
+    ],
+    "ремень кондиционера": [
+      "open",
+      "wear",
+      "slip"
+    ],
+    "муфта компрессора кондиционера": [
+      "burn",
+      "wear",
+      "jam"
+    ],
+    "трубка кондиционера": [
+      "crack",
+      "seal",
+      "leak"
+    ],
+    "датчик давления кондиционера": [
+      "wrong",
+      "contact",
+      "fail"
+    ],
+    "шланг отопителя": [
+      "crack",
+      "detach",
+      "leak"
+    ],
+    "мотор заслонки печки": [
+      "jam",
+      "burn",
+      "fail"
+    ],
+    "слив люка": [
+      "clog",
+      "detach"
+    ],
+    "бачок тормозной жидкости": [
+      "level",
+      "crack",
+      "leak"
+    ],
+    "тормозная жидкость": [
+      "level",
+      "water"
+    ],
+    "тормозной барабан": [
+      "wear",
+      "deform",
+      "crack"
+    ],
+    "колодки стояночного тормоза": [
+      "wear",
+      "jam",
+      "detach"
+    ],
+    "датчик износа колодок": [
+      "open",
+      "wrong",
+      "contact"
+    ],
+    "пыльник шаровой опоры": [
+      "tear",
+      "crack",
+      "detach"
+    ],
+    "пыльник рулевой рейки": [
+      "tear",
+      "crack",
+      "detach"
+    ],
+    "жидкость гидроусилителя": [
+      "level",
+      "dirt"
+    ],
+    "опора стойки": [
+      "wear",
+      "play",
+      "tear"
+    ],
+    "гайка колеса": [
+      "loose",
+      "lose"
+    ],
+    "протектор шины": [
+      "wear",
+      "tear",
+      "peel"
+    ],
+    "колпак колеса": [
+      "loose",
+      "lose",
+      "crack"
+    ],
+    "сальник коробки передач": [
+      "wear",
+      "tear",
+      "leak"
+    ],
+    "подвесной подшипник кардана": [
+      "wear",
+      "jam",
+      "play"
+    ],
+    "маховик": [
+      "wear",
+      "crack",
+      "play"
+    ],
+    "масло коробки передач": [
+      "low",
+      "leak",
+      "dirt"
+    ],
+    "задний стеклоочиститель": [
+      "wear",
+      "tear",
+      "jam"
+    ],
+    "мотор заднего дворника": [
+      "burn",
+      "jam",
+      "fail"
+    ],
+    "форсунка заднего омывателя": [
+      "clog",
+      "icing",
+      "detach"
+    ],
+    "лампа заднего хода": [
+      "burn",
+      "contact",
+      "fail"
+    ],
+    "лампа габаритного огня": [
+      "burn",
+      "contact"
+    ],
+    "выключатель заднего хода": [
+      "stick",
+      "contact",
+      "fail"
+    ],
+    "реле фар": [
+      "stick",
+      "burn",
+      "contact"
+    ],
+    "блок предохранителей": [
+      "melt",
+      "contact",
+      "water"
+    ],
+    "предохранитель прикуривателя": [
+      "burn",
+      "contact"
+    ],
+    "предохранитель печки": [
+      "burn",
+      "contact"
+    ],
+    "предохранитель стеклоподъёмника": [
+      "burn",
+      "contact"
+    ],
+    "жгут проводов двери": [
+      "open",
+      "short",
+      "contact"
+    ],
+    "брелок сигнализации": [
+      "power",
+      "off",
+      "water"
+    ],
+    "антенна": [
+      "break_",
+      "contact",
+      "loose"
+    ],
+    "рычаг дворников": [
+      "break_",
+      "contact",
+      "stick"
+    ],
+    "кнопка звукового сигнала": [
+      "contact",
+      "stick"
+    ],
+    "механизм складывания зеркала": [
+      "jam",
+      "break_",
+      "wear"
+    ],
+    "уплотнитель лобового стекла": [
+      "wear",
+      "seal",
+      "tear"
+    ],
+    "дверной уплотнитель стекла": [
+      "wear",
+      "tear",
+      "detach"
+    ],
+    "петля капота": [
+      "loose",
+      "rust",
+      "jam"
+    ],
+    "замок лючка бензобака": [
+      "jam",
+      "icing",
+      "break_"
+    ],
+    "привод багажника": [
+      "jam",
+      "burn",
+      "fail"
+    ],
+    "кнопка открытия багажника": [
+      "contact",
+      "stick",
+      "fail"
+    ],
+    "личинка замка багажника": [
+      "jam",
+      "icing",
+      "wear"
+    ]
+  },
+  "defects": {
+    "wear": "износ детали",
+    "break": "механическое повреждение",
+    "crack": "трещина в детали",
+    "jam": "заклинивание механизма",
+    "play": "появление люфта",
+    "loose": "ослабление крепления",
+    "clog": "засорение",
+    "dirt": "загрязнение",
+    "burn": "перегорание",
+    "leak": "утечка жидкости",
+    "level": "недостаток жидкости",
+    "cold": "замерзание жидкости",
+    "empty": "отсутствие топлива",
+    "contact": "нарушение контакта",
+    "oxide": "окисление контактов",
+    "charge": "отсутствие зарядки",
+    "open": "обрыв",
+    "deform": "деформация детали",
+    "slip": "пробуксовка",
+    "tear": "разрыв материала",
+    "air": "утечка воздуха",
+    "hole": "прокол",
+    "seal": "потеря герметичности",
+    "heat": "перегрев",
+    "align": "нарушение регулировки",
+    "rust": "коррозия металла",
+    "wrong": "ошибка измерения",
+    "melt": "оплавление",
+    "block": "блокировка запуска",
+    "freeze": "зависание устройства",
+    "fade": "потеря яркости",
+    "water": "попадание воды",
+    "stop": "полная остановка механизма",
+    "power": "отсутствие электропитания",
+    "spark": "пропадание искры",
+    "short": "короткое замыкание",
+    "drop": "недостаточное давление",
+    "noise": "посторонний шум",
+    "weak": "снижение эффективности",
+    "peel": "отслоение покрытия",
+    "detach": "отсоединение детали",
+    "foreign": "попадание постороннего предмета",
+    "fog": "помутнение",
+    "deflate": "снижение давления",
+    "burst": "пробоина",
+    "stretch": "растяжение",
+    "chip": "скол",
+    "stick": "залипание",
+    "bend": "изгиб",
+    "lack": "недостаток смазки",
+    "flat": "разряд батареи",
+    "corrode": "окисление",
+    "burnout": "перегрев обмотки",
+    "stuck": "заедание",
+    "fail": "полный отказ",
+    "split": "обрыв троса",
+    "icing": "обледенение",
+    "off": "сбой электроники",
+    "bulge": "вздутие",
+    "loosewire": "обрыв цепи",
+    "warp": "биение",
+    "rain": "запотевание",
+    "breakage": "поломка детали",
+    "break_": "излом детали",
+    "stuck_closed": "заклинивание в закрытом положении",
+    "stuck_open": "заклинивание в открытом положении",
+    "skip": "перескок привода",
+    "wearbrush": "износ щёток",
+    "bearing": "износ подшипника",
+    "disbalance": "дисбаланс",
+    "gap": "неправильный зазор",
+    "loss": "потеря ёмкости",
+    "adjust": "нарушение регулировки",
+    "bubble": "воздушная пробка",
+    "scale": "отложения накипи",
+    "condensation": "запотевание изнутри",
+    "strike": "механическая поломка",
+    "rub": "истирание",
+    "no_air": "подсос воздуха",
+    "spent": "выработан ресурс",
+    "stones": "повреждение от удара",
+    "pressure": "избыточное давление",
+    "burnthrough": "прогар",
+    "lose": "потеря детали",
+    "buckle": "проседание",
+    "low": "недостаток масла"
+  },
+  "extra": {
+    "sensing_device": [
+      "функция",
+      "выполнять роль датчика"
+    ],
+    "relay_device": [
+      "функция",
+      "работать как реле"
+    ],
+    "inside_a_door": [
+      "место",
+      "внутри двери"
+    ],
+    "door_object": [
+      "связь",
+      "боковой дверью"
+    ],
+    "optics": [
+      "связь",
+      "наружным освещением"
+    ],
+    "forward_light": [
+      "функция",
+      "освещать дорогу впереди"
+    ],
+    "lighting_switch": [
+      "связь",
+      "управлением светом"
+    ],
+    "cable": [
+      "функция",
+      "передавать усилие через трос"
+    ],
+    "joint": [
+      "функция",
+      "позволять деталям поворачиваться относительно друг друга"
+    ],
+    "gasket": [
+      "функция",
+      "уплотнять стык двух деталей"
+    ],
+    "loadbearing": [
+      "функция",
+      "нести вес автомобиля"
+    ],
+    "reservoir": [
+      "функция",
+      "находиться в баке"
+    ],
+    "filler": [
+      "функция",
+      "закрывать горловину"
+    ],
+    "strap": [
+      "функция",
+      "выполнять роль ремня"
+    ],
+    "driverinput": [
+      "функция",
+      "нажиматься рукой"
+    ],
+    "lock_part": [
+      "связь",
+      "закрыванием капота"
+    ],
+    "on_wheel": [
+      "место",
+      "на самом колесе"
+    ],
+    "contains_fluid": [
+      "функция",
+      "контактировать с технической жидкостью"
+    ],
+    "under_voltage": [
+      "функция",
+      "защищать электропроводку"
+    ],
+    "rotor": [
+      "функция",
+      "передавать крутящий момент от двигателя"
+    ],
+    "intake_pressure": [
+      "связь",
+      "подачей воздуха в двигатель"
+    ],
+    "central_locking": [
+      "связь",
+      "центральным замком"
+    ],
+    "brakehand": [
+      "связь",
+      "стояночным тормозом"
+    ],
+    "exterior_trim": [
+      "связь",
+      "наружной отделкой кузова"
+    ]
+  }
+}
